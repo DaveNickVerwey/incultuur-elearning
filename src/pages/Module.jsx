@@ -50,19 +50,19 @@ const kaderCss = `
   text-transform: uppercase;
   margin-bottom: 0.4rem;
 }
-/* TIP — warm/geel */
+/* TIP: warm/geel */
 .kader-tip { background: #FDF0DC; border-color: #f0d090; }
 .kader-tip .kader-label { color: #7A4A05; }
 .kader-tip p { color: #4a3208; }
-/* VOORBEELD — teal/groen */
+/* VOORBEELD: teal/groen */
 .kader-voorbeeld { background: #E0F5F4; border-color: #00A99D40; }
 .kader-voorbeeld .kader-label { color: #006B63; }
 .kader-voorbeeld p { color: #1a3a37; }
-/* ONDERZOEK — paars */
+/* ONDERZOEK: paars */
 .kader-onderzoek { background: #EFEDFC; border-color: #d4cff2; }
 .kader-onderzoek .kader-label { color: #3D3280; }
 .kader-onderzoek p { color: #2a2555; }
-/* RICHTLIJNEN — blauw */
+/* RICHTLIJNEN: blauw */
 .kader-richtlijnen { background: #E6EEFF; border-color: #c5d1ef; }
 .kader-richtlijnen .kader-label { color: #1A3080; }
 .kader-richtlijnen p { color: #15245a; }
@@ -199,7 +199,7 @@ function Module() {
   const volledigeActie = `${module.actieOpdracht.prefix} ${actie}`
 
   const handleMailActie = () => {
-    const onderwerp = encodeURIComponent(`Mijn actie – InCultuur Boost Module ${module.nr}`)
+    const onderwerp = encodeURIComponent(`Mijn actie - InCultuur Boost Module ${module.nr}`)
     const body = encodeURIComponent(`Hallo,\n\nIk heb Module ${module.nr} (${module.titel}) van de InCultuur Boost afgerond.\n\nMijn actie:\n${volledigeActie}\n\nSucces!`)
     window.location.href = `mailto:${user.email}?subject=${onderwerp}&body=${body}`
   }
@@ -714,7 +714,7 @@ function Module() {
 
               {actieIngevuld && (
                 <div style={{ background: 'white', borderRadius: '12px', padding: '1.5rem', marginBottom: '1.5rem', border: `2px solid ${actieKleur}` }}>
-                  <p style={{ margin: '0 0 1rem', fontWeight: '700', fontSize: '0.82rem', letterSpacing: '0.07em', color: actieKleurDark, textTransform: 'uppercase' }}>Bewaar je actie — kies wat bij je past</p>
+                  <p style={{ margin: '0 0 1rem', fontWeight: '700', fontSize: '0.82rem', letterSpacing: '0.07em', color: actieKleurDark, textTransform: 'uppercase' }}>Bewaar je actie: kies wat bij je past</p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
                     <button onClick={handleMailActie} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', padding: '0.85rem 1rem', background: 'white', border: '1.5px solid #ddd', borderRadius: '8px', cursor: 'pointer', fontSize: '0.9rem', color: '#333', fontFamily: 'system-ui', textAlign: 'left', width: '100%' }}>
                       <span style={{ fontSize: '1.2rem' }}>✉️</span>
@@ -727,7 +727,7 @@ function Module() {
                       <span style={{ fontSize: '1.2rem' }}>📅</span>
                       <div>
                         <div style={{ fontWeight: '600' }}>Plan in Google Agenda</div>
-                        <div style={{ fontSize: '0.78rem', color: '#555' }}>Agenda-item voor over een week — titel "InCultuur actie"</div>
+                        <div style={{ fontSize: '0.78rem', color: '#555' }}>Agenda-item voor over een week, titel "InCultuur actie"</div>
                       </div>
                     </button>
                     <button onClick={handleLinkedIn} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', padding: '0.85rem 1rem', background: linkedInGekopieerd ? '#FFF2DF' : 'white', border: linkedInGekopieerd ? `1.5px solid ${actieKleur}` : '1.5px solid #ddd', borderRadius: '8px', cursor: 'pointer', fontSize: '0.9rem', color: '#333', fontFamily: 'system-ui', textAlign: 'left', width: '100%', transition: 'all 0.2s' }}>
@@ -737,7 +737,7 @@ function Module() {
                           {linkedInGekopieerd ? '✓ Tekst gekopieerd! Plak in LinkedIn' : 'Delen op LinkedIn'}
                         </div>
                         <div style={{ fontSize: '0.78rem', color: '#555' }}>
-                          {linkedInGekopieerd ? 'LinkedIn opent zo — Cmd+V of Ctrl+V om te plakken' : 'Kopieert je tekst en opent LinkedIn'}
+                          {linkedInGekopieerd ? 'LinkedIn opent zo: Cmd+V of Ctrl+V om te plakken' : 'Kopieert je tekst en opent LinkedIn'}
                         </div>
                       </div>
                     </button>

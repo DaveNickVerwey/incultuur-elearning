@@ -72,10 +72,10 @@ function WelkomIntro() {
           De culturele sector werkt met de Code Diversiteit & Inclusie. Deze helpt organisaties om inclusiever te werken op vier gebieden:
         </p>
         <ul style={{ color: '#333', lineHeight: '1.85', fontSize: '0.95rem', marginBottom: '2rem', paddingLeft: '1.25rem' }}>
-          <li><strong>Programma</strong> – wat je maakt en organiseert</li>
-          <li><strong>Publiek</strong> – wie zich welkom voelt</li>
-          <li><strong>Personeel</strong> – wie er werkt en meedoet</li>
-          <li><strong>Partners</strong> – met wie je samenwerkt</li>
+          <li><strong>Programma</strong> - wat je maakt en organiseert</li>
+          <li><strong>Publiek</strong> - wie zich welkom voelt</li>
+          <li><strong>Personeel</strong> - wie er werkt en meedoet</li>
+          <li><strong>Partners</strong> - met wie je samenwerkt</li>
         </ul>
 
         {/* Sectie: Wat kun jij doen */}

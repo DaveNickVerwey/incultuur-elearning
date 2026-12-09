@@ -21,13 +21,13 @@ const stappen = [
   {
     id: 'fysiek',
     titel: 'Fysieke toegankelijkheid',
-    intro: 'Loop zelf door je gebouw en beantwoord de vragen. Neem hier écht de tijd voor — pak een notitieblokje en doe een ronde door je locatie. Kijk met de ogen van een bezoeker die moeite heeft met lopen, zien of horen.',
+    intro: 'Loop zelf door je gebouw en beantwoord de vragen. Neem hier écht de tijd voor: pak een notitieblokje en doe een ronde door je locatie. Kijk met de ogen van een bezoeker die moeite heeft met lopen, zien of horen.',
     vragen: [
       { id: 'ingang', type: 'check', label: 'De hoofdingang is minimaal 85cm breed en drempelvrij', tip: 'Meet de breedte van de deur en controleer of er een drempel is. 85cm is de minimale breedte voor een rolstoel.' },
       { id: 'invalidentoilet', type: 'check', label: 'Er is een toegankelijk toilet aanwezig', tip: 'Controleer of het toilet groot genoeg is voor een rolstoel (minimaal 150x150cm vrije ruimte) en of er een beugel aanwezig is.' },
       { id: 'lift', type: 'check', label: 'Alle verdiepingen zijn bereikbaar zonder trap', tip: 'Is er een lift, hellingbaan of alternatieve route? Test of een bezoeker in een rolstoel zelfstandig alle ruimtes kan bereiken.' },
       { id: 'bewegwijzering', type: 'check', label: 'De bewegwijzering is duidelijk en goed zichtbaar', tip: 'Loop de route van ingang naar de belangrijkste ruimtes. Zijn de bordjes groot genoeg? Staan ze op de juiste hoogte? Zijn ze ook zichtbaar voor iemand met een visuele beperking?' },
-      { id: 'rustigehoek', type: 'check', label: 'Er is een rustige plek waar bezoekers even kunnen uitrusten', tip: 'Dit hoeft niet groot te zijn — een stoel in een stille hoek is al waardevol. Kijk of er ergens een plek is weg van drukte en geluid.' },
+      { id: 'rustigehoek', type: 'check', label: 'Er is een rustige plek waar bezoekers even kunnen uitrusten', tip: 'Dit hoeft niet groot te zijn, een stoel in een stille hoek is al waardevol. Kijk of er ergens een plek is weg van drukte en geluid.' },
       { id: 'geleidelijnen', type: 'check', label: 'Er zijn geleidelijnen of visuele markeringen voor mensen met een visuele beperking', tip: 'Geleidelijnen zijn ribbels in de vloer die blinden en slechtzienden de weg wijzen. Kijk of deze aanwezig zijn bij ingangen en trappen.' },
       { id: 'fysiek_score', type: 'slider', label: 'Hoe toegankelijk is de fysieke ruimte overall?', tip: 'Geef een eerlijk cijfer op basis van wat je zojuist hebt ontdekt. Vertrouw op je eigen indruk.' },
     ],
@@ -35,7 +35,7 @@ const stappen = [
   {
     id: 'bezoekers',
     titel: 'Bezoekersonderzoek',
-    intro: 'Ga het gesprek aan met je bezoekers! Spreek minimaal 3 bezoekers aan — het liefst mensen met verschillende achtergronden. Vraag ze kort naar hun ervaring. Dit is misschien het meest waardevolle onderdeel van deze audit: je hoort het rechtstreeks van de mensen om wie het gaat.',
+    intro: 'Ga het gesprek aan met je bezoekers! Spreek minimaal 3 bezoekers aan, het liefst mensen met verschillende achtergronden. Vraag ze kort naar hun ervaring. Dit is misschien het meest waardevolle onderdeel van deze audit: je hoort het rechtstreeks van de mensen om wie het gaat.',
     vragen: [
       { id: 'welkom_score', type: 'slider', label: 'Hoe welkom voelden bezoekers zich gemiddeld? (1-10)', tip: 'Vraag minimaal 3 bezoekers: "Op een schaal van 1 tot 10, hoe welkom voelde u zich bij binnenkomst?" Noteer de scores en vul het gemiddelde in.' },
       { id: 'zelfstandig', type: 'check', label: 'Bezoekers konden alles zelfstandig vinden zonder hulp te vragen', tip: 'Vraag bezoekers: "Heeft u ergens hulp bij nodig gehad om iets te vinden?" Als meer dan 1 op de 3 bezoekers dit bevestigt, vink dan niet aan.' },
@@ -46,11 +46,11 @@ const stappen = [
   {
     id: 'digitaal',
     titel: 'Digitale & communicatie check',
-    intro: 'Open je website en social media kanalen en doorloop de vragen. Je hoeft geen technisch expert te zijn — de meeste dingen kun je gewoon met je ogen beoordelen.',
+    intro: 'Open je website en social media kanalen en doorloop de vragen. Je hoeft geen technisch expert te zijn, de meeste dingen kun je gewoon met je ogen beoordelen.',
     vragen: [
       { id: 'website_toegankelijk', type: 'check', label: 'De website vermeldt duidelijk wat de toegankelijkheidsmogelijkheden zijn', tip: 'Zoek op je website naar informatie over toegankelijkheid. Staat er iets over invalidentoilet, parkeren, of toegankelijke ingang? Als je het niet kunt vinden, kunnen bezoekers dat ook niet.' },
-      { id: 'alt_teksten', type: 'check', label: 'Afbeeldingen op de website hebben beschrijvende alt-teksten', tip: 'Klik met de rechtermuisknop op een afbeelding op je website en kies "Inspecteren". Zoek naar alt="..." — staat er een beschrijving? Doe dit bij 3 afbeeldingen.' },
-      { id: 'ondertitels', type: 'check', label: 'Video\'s op de website of social media hebben ondertitels', tip: 'Bekijk een video op je website of Instagram. Zijn er ondertitels? YouTube genereert automatisch ondertitels — zijn die ingeschakeld?' },
+      { id: 'alt_teksten', type: 'check', label: 'Afbeeldingen op de website hebben beschrijvende alt-teksten', tip: 'Klik met de rechtermuisknop op een afbeelding op je website en kies "Inspecteren". Zoek naar alt="...". Staat er een beschrijving? Doe dit bij 3 afbeeldingen.' },
+      { id: 'ondertitels', type: 'check', label: 'Video\'s op de website of social media hebben ondertitels', tip: 'Bekijk een video op je website of Instagram. Zijn er ondertitels? YouTube genereert automatisch ondertitels. Zijn die ingeschakeld?' },
       { id: 'begrijpelijke_taal', type: 'check', label: 'De communicatie is geschreven in begrijpelijke taal (B1-niveau)', tip: 'Lees een nieuwsbericht of aankondiging op je website. Zijn de zinnen kort? Wordt jargon vermeden? Vraag iemand zonder cultuurachtergrond het te lezen.' },
       { id: 'social_inclusief', type: 'check', label: 'Social media berichten zijn inclusief (bijschriften bij foto\'s, geen exclusief taalgebruik)', tip: 'Bekijk je laatste 5 Instagram- of Facebook-posts. Staan er beschrijvingen bij de foto\'s? Is het taalgebruik inclusief en uitnodigend voor iedereen?' },
       { id: 'digitaal_score', type: 'slider', label: 'Hoe digitaal toegankelijk is jouw organisatie overall?', tip: 'Geef een eerlijk cijfer op basis van wat je zojuist hebt ontdekt.' },
@@ -81,16 +81,16 @@ const berekenCijfer = (antwoorden) => {
 const genereerTodos = (antwoorden) => {
   const todos = []
 
-  if (!antwoorden.ingang) todos.push('Controleer en verbeter de toegankelijkheid van de hoofdingang — meet de breedte en verwijder drempels waar mogelijk.')
-  if (!antwoorden.invalidentoilet) todos.push('Zorg voor een toegankelijk toilet — neem contact op met een toegankelijkheidsadviseur voor de vereisten.')
-  if (!antwoorden.lift) todos.push('Maak alle verdiepingen bereikbaar zonder trap — onderzoek de mogelijkheid van een lift of hellingbaan.')
-  if (!antwoorden.bewegwijzering) todos.push('Verbeter de bewegwijzering — grotere bordjes, hogere plaatsing en duidelijkere kleuren.')
-  if (!antwoorden.rustigehoek) todos.push('Creëer een rustige hoek — een stoel in een stille ruimte is al een grote stap.')
+  if (!antwoorden.ingang) todos.push('Controleer en verbeter de toegankelijkheid van de hoofdingang: meet de breedte en verwijder drempels waar mogelijk.')
+  if (!antwoorden.invalidentoilet) todos.push('Zorg voor een toegankelijk toilet: neem contact op met een toegankelijkheidsadviseur voor de vereisten.')
+  if (!antwoorden.lift) todos.push('Maak alle verdiepingen bereikbaar zonder trap: onderzoek de mogelijkheid van een lift of hellingbaan.')
+  if (!antwoorden.bewegwijzering) todos.push('Verbeter de bewegwijzering: grotere bordjes, hogere plaatsing en duidelijkere kleuren.')
+  if (!antwoorden.rustigehoek) todos.push('Creëer een rustige hoek: een stoel in een stille ruimte is al een grote stap.')
   if (!antwoorden.website_toegankelijk) todos.push('Voeg een toegankelijkheidspagina toe aan je website met informatie over faciliteiten.')
-  if (!antwoorden.ondertitels) todos.push('Voeg ondertitels toe aan video\'s — YouTube en Instagram bieden automatische ondertiteling.')
-  if (!antwoorden.begrijpelijke_taal) todos.push('Herschrijf je communicatie op B1-niveau — gebruik kortere zinnen en minder jargon.')
-  if ((antwoorden.welkom_score || 5) < 7) todos.push('Werk aan de welkomstbeleving — train medewerkers in inclusieve ontvangst en zorg voor een uitnodigende entree.')
-  if (!antwoorden.alt_teksten) todos.push('Voeg alt-teksten toe aan afbeeldingen op je website — dit helpt mensen met een visuele beperking.')
+  if (!antwoorden.ondertitels) todos.push('Voeg ondertitels toe aan video\'s, YouTube en Instagram bieden automatische ondertiteling.')
+  if (!antwoorden.begrijpelijke_taal) todos.push('Herschrijf je communicatie op B1-niveau: gebruik kortere zinnen en minder jargon.')
+  if ((antwoorden.welkom_score || 5) < 7) todos.push('Werk aan de welkomstbeleving: train medewerkers in inclusieve ontvangst en zorg voor een uitnodigende entree.')
+  if (!antwoorden.alt_teksten) todos.push('Voeg alt-teksten toe aan afbeeldingen op je website: dit helpt mensen met een visuele beperking.')
 
   return todos.slice(0, 3)
 }
@@ -152,10 +152,10 @@ function MijnOrganisatie() {
           <div style={{ background: `linear-gradient(135deg, ${blauw}, #024a8f)`, borderRadius: '12px', padding: '2rem', marginBottom: '2rem', color: 'white' }}>
             <h2 style={{ margin: '0 0 1rem', fontSize: '1.3rem' }}>Hoe toegankelijk is jouw organisatie écht?</h2>
             <p style={{ lineHeight: '1.7', opacity: 0.9, marginBottom: '1rem' }}>
-              Dit is geen gewoon formulier. Dit is een actieve audit waarbij je zelf op onderzoek uitgaat — door je gebouw loopt, met bezoekers praat en je digitale kanalen onder de loep neemt. Verwacht je maar aan een uur werk, verspreid over meerdere momenten.
+              Dit is geen gewoon formulier. Dit is een actieve audit waarbij je zelf op onderzoek uitgaat, door je gebouw loopt, met bezoekers praat en je digitale kanalen onder de loep neemt. Verwacht je maar aan een uur werk, verspreid over meerdere momenten.
             </p>
             <p style={{ lineHeight: '1.7', opacity: 0.9, marginBottom: 0 }}>
-              Aan het einde krijg je een rapportcijfer en drie concrete to-do's waarmee je direct aan de slag kunt. Vul de vragen zo eerlijk mogelijk in — de uitkomst is voor jezelf en helpt je om te bepalen waar je de meeste winst kunt behalen.
+              Aan het einde krijg je een rapportcijfer en drie concrete to-do's waarmee je direct aan de slag kunt. Vul de vragen zo eerlijk mogelijk in, de uitkomst is voor jezelf en helpt je om te bepalen waar je de meeste winst kunt behalen.
             </p>
           </div>
         )}

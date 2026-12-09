@@ -17,7 +17,7 @@ const beperkingen = [
     helpt: 'Hellingbaan, lage balie, ruime obstakelvrije routes, zitplekken.',
     verdieping: `Fysieke en motorische beperkingen verschillen enorm van persoon tot persoon. De een gebruikt een rolstoel, de ander een loophulpmiddel, en weer iemand anders heeft een beperkte handfunctie of ongecontroleerde bewegingen zoals spasmen. Dat speelt mee bij alledaagse dingen: eten en drinken, of het vasthouden van een glas of programmaboekje.
 
-Iets om je bewust van te zijn: een fysieke beperking zegt niets over iemands denkvermogen. Toch worden mensen die een rolstoel gebruiken of spasmen hebben vaak anders behandeld — bijvoorbeeld doordat mensen langzamer tegen hen gaan praten of zich richten tot de persoon die met hen mee is. Word je bewust van zulke aannames en wacht even met je reactie.`,
+Iets om je bewust van te zijn: een fysieke beperking zegt niets over iemands denkvermogen. Toch worden mensen die een rolstoel gebruiken of spasmen hebben vaak anders behandeld, bijvoorbeeld doordat mensen langzamer tegen hen gaan praten of zich richten tot de persoon die met hen mee is. Word je bewust van zulke aannames en wacht even met je reactie.`,
     inCultuur: 'trappen zonder lift of hellingbaan, smalle deuren, drempels, hoge balies en bars, geen plek om te rusten, podia die alleen via een trap bereikbaar zijn (ook voor artiesten).',
   },
   {
@@ -28,7 +28,7 @@ Iets om je bewust van te zijn: een fysieke beperking zegt niets over iemands den
 
 Horen: tussen slechthorend en doof zit veel. Denk aan tinnitus, moeite om spraak uit achtergrondlawaai te filteren, of gehoorverlies aan één kant. De behoeften verschillen: de een gebruikt gebarentaal, de ander leest mee van de lippen, en weer iemand anders heeft juist een rustige, galmvrije ruimte nodig.
 
-Meestal denken we bij zintuiglijk aan zien en horen. Maar we hebben meer zintuigen: ook tast, reuk en smaak. In cultuur zijn tast en smaak vaak een kans — denk aan voelbare kunst en tastmodellen, of werk waarin geur en smaak worden ingezet. Andersom kunnen zintuigen ook overweldigen: fel licht, harde geluiden, sterke geuren of bepaalde texturen kunnen voor de één te veel worden.`,
+Meestal denken we bij zintuiglijk aan zien en horen. Maar we hebben meer zintuigen: ook tast, reuk en smaak. In cultuur zijn tast en smaak vaak een kans: denk aan voelbare kunst en tastmodellen, of werk waarin geur en smaak worden ingezet. Andersom kunnen zintuigen ook overweldigen: fel licht, harde geluiden, sterke geuren of bepaalde texturen kunnen voor de één te veel worden.`,
     inCultuur: 'informatie die alleen visueel of alleen hoorbaar is, slecht contrast, beeld zonder gesproken uitleg, gesproken informatie zonder alternatief.',
   },
   {
@@ -37,7 +37,7 @@ Meestal denken we bij zintuiglijk aan zien en horen. Maar we hebben meer zintuig
     helpt: 'Duidelijke taal, pictogrammen en beeld, kleine behapbare stukjes.',
     verdieping: `Hoe sterk een verstandelijke beperking speelt, verschilt sterk per persoon. Vaak gaat het om moeite met lezen, met ingewikkelde informatie, of met taken die uit veel handelingen bestaan.
 
-Belangrijk: een verstandelijke beperking zegt niets over iemands gevoel, humor of smaak. Behandel volwassenen dus als volwassenen, niet als kinderen. En bedenk dat duidelijke taal een veel grotere groep helpt — ook laaggeletterdheid en een andere moedertaal spelen mee.`,
+Belangrijk: een verstandelijke beperking zegt niets over iemands gevoel, humor of smaak. Behandel volwassenen dus als volwassenen, niet als kinderen. En bedenk dat duidelijke taal een veel grotere groep helpt, ook laaggeletterdheid en een andere moedertaal spelen mee.`,
     inCultuur: 'ingewikkelde teksten, abstracte uitleg, onduidelijke routing, een aankoopproces met veel handelingen, weinig beeld of voorbeelden.',
   },
   {
@@ -66,14 +66,14 @@ Wat vaak het meest helpt is voorspelbaarheid, een veilige sfeer, en het gevoel d
     helpt: 'Zitplekken en rustruimtes, pauzes, flexibele kaartjes, korte afstanden.',
     verdieping: `Veel mensen leven met een chronische ziekte, bijvoorbeeld ME of langdurige covid, een auto-immuunziekte, pijn of extreme vermoeidheid. Zulke ziekten zijn vaak onzichtbaar en verschillen per dag.
 
-Een handige uitleg is de lepelmetafoor: je hebt maar een beperkt aantal "lepels" energie per dag, en alles kost er een paar — van reizen tot een drukke zaal. Op is op, en rust vult de voorraad langzaam weer aan.`,
+Een handige uitleg is de lepelmetafoor: je hebt maar een beperkt aantal "lepels" energie per dag, en alles kost er een paar, van reizen tot een drukke zaal. Op is op, en rust vult de voorraad langzaam weer aan.`,
     inCultuur: 'lange programma\'s zonder pauze, lang staan of in de rij, grote afstanden binnen een gebouw, geen plek om te zitten, en kaartjes die je niet kunt omruilen als je die dag niet kunt.',
   },
 ]
 
 const inzichten = [
   { titel: 'Niet-zichtbaar is de regel, niet de uitzondering', tekst: 'De meeste beperkingen merk je niet aan iemand. Maak dingen daarom standaard toegankelijk, in plaats van pas als iemand erom vraagt.' },
-  { titel: 'Toegankelijkheid helpt vaak een brede groep, maar niet altijd iedereen tegelijk', tekst: 'Heldere taal, contrast, rustplekken en duidelijke routing zijn fijn voor bijna iedereen. Tegelijk botsen behoeften soms — een gladde vloer prettig voor rolstoelgebruikers kan lastig zijn voor iemand met een kruk. De perfecte oplossing bestaat niet altijd. En dat is oké.' },
+  { titel: 'Toegankelijkheid helpt vaak een brede groep, maar niet altijd iedereen tegelijk', tekst: 'Heldere taal, contrast, rustplekken en duidelijke routing zijn fijn voor bijna iedereen. Tegelijk botsen behoeften soms: een gladde vloer prettig voor rolstoelgebruikers kan lastig zijn voor iemand met een kruk. De perfecte oplossing bestaat niet altijd. En dat is oké.' },
   { titel: 'Niet alles hoeft in één keer perfect', tekst: 'Je kunt niet alles 100% toegankelijk maken voor 100% van de mensen. Maak keuzes, maar maak ze bewust. Begin, en durf fouten te maken.' },
   { titel: 'Niets over ons, zonder ons', tekst: 'Dat is al decennia de leus van de gehandicaptenbeweging. Vul nooit voor een ander in wat diegene nodig heeft, maar bedenk toegankelijkheid mét de mensen om wie het gaat en toets je keuzes bij hen.' },
 ]

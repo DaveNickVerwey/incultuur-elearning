@@ -132,7 +132,7 @@ function TipsEnTools() {
                 return (
                   <div key={letter} style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '5px 10px', borderRadius: '20px', background: '#E0F5F4', border: mijnLetter === letter ? `2px solid ${groenDark}` : '1.5px solid transparent' }}>
                     <Icoon size={16} stroke={1.7} color={groenDark} />
-                    <span style={{ fontSize: '11px', fontWeight: '600', color: groenDark, lineHeight: '1.3' }}>{letter} — {d.label}</span>
+                    <span style={{ fontSize: '11px', fontWeight: '600', color: groenDark, lineHeight: '1.3' }}>{letter}: {d.label}</span>
                     {mijnLetter === letter && <span style={{ fontSize: '9px', background: groenDark, color: 'white', padding: '1px 5px', borderRadius: '10px', fontWeight: '700', flexShrink: 0 }}>jij</span>}
                   </div>
                 )

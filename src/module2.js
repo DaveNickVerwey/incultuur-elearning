@@ -101,7 +101,7 @@ export const module2 = {
         { titel: 'Techniek', tekst: 'Een toegankelijke website en een ticketsysteem waarin een rolstoelplaats gewoon te koop staat, zijn inmiddels de standaard. Zet het in je eisen bij een nieuw pakket of een vernieuwing, dan kost het niets extra. Een bestaande website achteraf laten aanpassen kost wel geld.' },
         { titel: 'Keuzes die geld kosten', tekst: 'Een gratis tweede kaartje voor wie meekomt is beleid, en rolstoelplaatsen vragen ruimte in de zaal. Zet er eerlijk naast wat je nu misloopt: wie niet kan bestellen, koopt niets.' },
       ],
-      waarVandaan: [], // leeg — de tekst zit in de uitklapper hieronder
+      waarVandaan: [], // leeg, de tekst zit in de uitklapper hieronder
       waarVandaanUitklap: {
         titel: 'Waar komt het geld vandaan?',
         alineas: [
@@ -167,7 +167,7 @@ export const module2 = {
         toelichting: 'Kies één verandering (of meerdere) die bij jouw werk past. Repareer je achteraf, of neem je het vanaf het begin mee?',
         placeholder: 'Beschrijf welke verandering je zou willen doorvoeren...',
         voorbeeldenBlok: {
-          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu — wat jij bedenkt mag kleiner, groter of heel anders zijn.',
+          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu, wat jij bedenkt mag kleiner, groter of heel anders zijn.',
           groepen: [
             {
               titel: 'Achteraf toegankelijk maken',

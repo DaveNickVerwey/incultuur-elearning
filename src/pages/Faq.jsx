@@ -6,10 +6,10 @@ const groenDark = '#1A3080'
 
 const faqs = [
   { vraag: 'Kan ik de Boost pauzeren?', antwoord: 'Ja, je voortgang en reflecties worden automatisch opgeslagen. Je kunt op elk moment stoppen en later verder gaan.' },
-  { vraag: 'Moet ik alle modules doen?', antwoord: 'Je start met de module die past bij jouw rol. Daarna moedigen we je aan om ook de andere drie modules te doen — zo krijg je een compleet beeld van toegankelijkheid vanuit verschillende perspectieven.' },
+  { vraag: 'Moet ik alle modules doen?', antwoord: 'Je start met de module die past bij jouw rol. Daarna moedigen we je aan om ook de andere drie modules te doen, zo krijg je een compleet beeld van toegankelijkheid vanuit verschillende perspectieven.' },
   { vraag: 'Kan ik mijn reflecties terugzien?', antwoord: 'Ja, alle ingevulde reflecties en acties zijn terug te lezen via "Mijn profiel".' },
   { vraag: 'Hoe lang heb ik toegang?', antwoord: 'Je hebt toegang zolang het programma loopt. Ben je langer dan 3 maanden niet ingelogd? Dan wordt je account automatisch gedeactiveerd.' },
-  { vraag: 'Is de InCultuur Boost officieel gecertificeerd?', antwoord: 'De Boost geeft geen officieel certificaat voor toegankelijkheid of inclusie. De scores en profielen zijn bedoeld als reflectie- en gesprekstool — niet als beoordeling.' },
+  { vraag: 'Is de InCultuur Boost officieel gecertificeerd?', antwoord: 'De Boost geeft geen officieel certificaat voor toegankelijkheid of inclusie. De scores en profielen zijn bedoeld als reflectie- en gesprekstool, niet als beoordeling.' },
 ]
 
 function Faq() {

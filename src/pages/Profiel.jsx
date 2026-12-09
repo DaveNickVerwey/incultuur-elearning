@@ -126,7 +126,7 @@ function Profiel() {
                   style={{ width: '100%', padding: '0.75rem', border: '1.5px solid #ddd', borderRadius: '8px', fontSize: '0.95rem', outline: 'none', boxSizing: 'border-box', background: 'white', fontFamily: 'system-ui' }}
                   onFocus={(e) => e.target.style.borderColor = groen}
                   onBlur={(e) => e.target.style.borderColor = '#ddd'}>
-                  <option value="">— Kies je discipline —</option>
+                  <option value="">Kies je discipline</option>
                   {Object.keys(disciplineNaarModule).map((d) => (
                     <option key={d} value={d}>{d}</option>
                   ))}
@@ -145,7 +145,7 @@ function Profiel() {
             <>
               <h1 style={{ margin: '0 0 0.4rem', color: '#1a1a1a', fontSize: '1.5rem' }}>Waar sta je nu?</h1>
               <p style={{ color: '#555', marginBottom: '1.5rem', fontSize: '0.95rem', lineHeight: '1.65' }}>
-                Welk cijfer geef je jouw kennis over toegankelijkheid en inclusie? <strong>Geen toets, geen goed of fout — alleen een startpunt.</strong> Aan het eind kom je hierop terug en merk je je eigen groei.
+                Welk cijfer geef je jouw kennis over toegankelijkheid en inclusie? <strong>Geen toets, geen goed of fout, alleen een startpunt.</strong> Aan het eind kom je hierop terug en merk je je eigen groei.
               </p>
 
               <div style={{ background: '#f0fafa', borderRadius: '12px', padding: '1.75rem 1.5rem', marginBottom: '1.75rem' }}>

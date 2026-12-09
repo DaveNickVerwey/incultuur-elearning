@@ -118,7 +118,7 @@ function Welkom() {
             </h1>
             <p style={{ color: '#555', fontSize: '0.95rem', lineHeight: '1.65', margin: 0 }}>
               <strong>Geen toets. Geen goed of fout.</strong><br />
-              Wel een korte check-in om te ontdekken waar jij nu staat — en welke nieuwe inzichten je onderweg misschien opdoet. In jouw profiel staat de uitslag.
+              Wel een korte check-in om te ontdekken waar jij nu staat, en welke nieuwe inzichten je onderweg misschien opdoet. In jouw profiel staat de uitslag.
             </p>
           </div>
         )}

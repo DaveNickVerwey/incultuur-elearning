@@ -93,12 +93,12 @@ function Bewijs() {
             <h2 style={{ color: groenDark, fontSize: isMobiel ? '1.4rem' : '2rem', margin: '0 0 0.4rem', fontWeight: '700' }}>
               {profiel.naam} {profiel.achternaam}
             </h2>
-            <p style={{ color: '#555', margin: 0, fontSize: '0.95rem' }}>{profiel.functie} — {profiel.organisatie}</p>
+            <p style={{ color: '#555', margin: 0, fontSize: '0.95rem' }}>{profiel.functie}, {profiel.organisatie}</p>
           </div>
 
           {/* Intro tekst */}
           <p style={{ textAlign: 'center', color: '#444', lineHeight: '1.75', marginBottom: '2rem', fontSize: '0.95rem' }}>
-            heeft de <strong>InCultuur Boost</strong> succesvol afgerond — een praktische e-learning over
+            heeft de <strong>InCultuur Boost</strong> succesvol afgerond, een praktische e-learning over
             toegankelijkheid en inclusie in de cultuursector, ontwikkeld door InCultuur Den Haag.
           </p>
 

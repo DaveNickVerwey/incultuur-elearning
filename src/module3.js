@@ -181,7 +181,7 @@ export const module3 = {
         toelichting: 'Kies een of meer veranderingen die bij jouw werk passen. Regel je iets voor iemand persoonlijk, of voor de hele organisatie?',
         placeholder: 'Beschrijf welke verandering je zou willen doorvoeren...',
         voorbeeldenBlok: {
-          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu — wat jij bedenkt mag kleiner, groter of heel anders zijn.',
+          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu, wat jij bedenkt mag kleiner, groter of heel anders zijn.',
           groepen: [
             {
               titel: 'Voor iemand persoonlijk',

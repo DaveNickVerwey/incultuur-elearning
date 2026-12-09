@@ -14,7 +14,7 @@ const beperkingenUitgebreid = [
     titel: 'Fysiek / motorisch',
     tekst: `Fysieke en motorische beperkingen verschillen enorm van persoon tot persoon. De een gebruikt een rolstoel, de ander een loophulpmiddel, en weer iemand anders heeft een beperkte handfunctie of ongecontroleerde bewegingen zoals spasmen. Dat speelt mee bij alledaagse dingen: eten en drinken, of het vasthouden van een glas of programmaboekje.
 
-Iets om je bewust van te zijn: een fysieke beperking zegt niets over iemands denkvermogen. Toch worden mensen die een rolstoel gebruiken of spasmen hebben vaak anders behandeld — bijvoorbeeld doordat mensen langzamer tegen hen gaan praten of zich richten tot de persoon die met hen mee is. Word je bewust van zulke aannames en wacht even met je reactie.`,
+Iets om je bewust van te zijn: een fysieke beperking zegt niets over iemands denkvermogen. Toch worden mensen die een rolstoel gebruiken of spasmen hebben vaak anders behandeld, bijvoorbeeld doordat mensen langzamer tegen hen gaan praten of zich richten tot de persoon die met hen mee is. Word je bewust van zulke aannames en wacht even met je reactie.`,
     inCultuur: 'trappen zonder lift of hellingbaan, smalle deuren, drempels, hoge balies en bars, geen plek om te rusten, podia die alleen via een trap bereikbaar zijn (ook voor artiesten).',
     watHelpt: 'een lager deel van de balie of bar, een hellingbaan, rustpunten met een zitplek, een toegankelijk podium, ruime en obstakelvrije routes, een stabiele plek om iets neer te zetten (ook op rolstoelhoogte), en drinken met een rietje.',
   },
@@ -25,7 +25,7 @@ Iets om je bewust van te zijn: een fysieke beperking zegt niets over iemands den
 
 Horen: tussen slechthorend en doof zit veel. Denk aan tinnitus, moeite om spraak uit achtergrondlawaai te filteren, of gehoorverlies aan één kant. De behoeften verschillen: de een gebruikt gebarentaal, de ander leest mee van de lippen, en weer iemand anders heeft juist een rustige, galmvrije ruimte nodig.
 
-Meestal denken we bij zintuiglijk aan zien en horen (of allebei: doofblindheid). Maar we hebben meer zintuigen: ook tast, reuk en smaak. In cultuur zijn tast en smaak vaak een kans — denk aan voelbare kunst en tastmodellen, of werk waarin geur en smaak worden ingezet. Andersom kunnen zintuigen ook overweldigen: fel licht, harde geluiden, sterke geuren of bepaalde texturen kunnen voor de één te veel worden.`,
+Meestal denken we bij zintuiglijk aan zien en horen (of allebei: doofblindheid). Maar we hebben meer zintuigen: ook tast, reuk en smaak. In cultuur zijn tast en smaak vaak een kans: denk aan voelbare kunst en tastmodellen, of werk waarin geur en smaak worden ingezet. Andersom kunnen zintuigen ook overweldigen: fel licht, harde geluiden, sterke geuren of bepaalde texturen kunnen voor de één te veel worden.`,
     inCultuur: 'informatie die alleen visueel of alleen hoorbaar is, slecht contrast, beeld zonder gesproken uitleg, gesproken informatie zonder alternatief.',
     watHelpt: 'audiodescriptie, voelbare en tastbare elementen, goed contrast en grote letters, ondertiteling, een gebarentolk, een ringleiding, visuele ondersteuning bij gesproken tekst, en dove artiesten (deaf performers) op het podium.',
   },
@@ -34,7 +34,7 @@ Meestal denken we bij zintuiglijk aan zien en horen (of allebei: doofblindheid).
     titel: 'Verstandelijk',
     tekst: `Hoe sterk een verstandelijke beperking speelt, verschilt sterk per persoon. Vaak gaat het om moeite met lezen, met ingewikkelde informatie, of met taken die uit veel handelingen bestaan.
 
-Belangrijk: een verstandelijke beperking zegt niets over iemands gevoel, humor of smaak. Behandel volwassenen dus als volwassenen, niet als kinderen. En bedenk dat duidelijke taal een veel grotere groep helpt — ook laaggeletterdheid en een andere moedertaal spelen mee.`,
+Belangrijk: een verstandelijke beperking zegt niets over iemands gevoel, humor of smaak. Behandel volwassenen dus als volwassenen, niet als kinderen. En bedenk dat duidelijke taal een veel grotere groep helpt, ook laaggeletterdheid en een andere moedertaal spelen mee.`,
     inCultuur: 'ingewikkelde teksten, abstracte uitleg, onduidelijke routing, een aankoopproces met veel handelingen, weinig beeld of voorbeelden.',
     watHelpt: 'duidelijke taal, pictogrammen en beeld, informatie in kleine, behapbare stukjes, een rustige ontvangst, en de mogelijkheid om een begeleider mee te nemen (bijvoorbeeld gratis toegang voor een begeleider).',
   },
@@ -63,7 +63,7 @@ Wat vaak het meest helpt is voorspelbaarheid, een veilige sfeer, en het gevoel d
     titel: 'Chronische ziekte en energiebeperking',
     tekst: `Veel mensen leven met een chronische ziekte, bijvoorbeeld ME of langdurige covid, een auto-immuunziekte, pijn of extreme vermoeidheid. Zulke ziekten zijn vaak onzichtbaar en verschillen per dag.
 
-Een handige uitleg is de lepelmetafoor: je hebt maar een beperkt aantal "lepels" energie per dag, en alles kost er een paar — van reizen tot een drukke zaal. Op is op, en rust vult de voorraad langzaam weer aan.`,
+Een handige uitleg is de lepelmetafoor: je hebt maar een beperkt aantal "lepels" energie per dag, en alles kost er een paar, van reizen tot een drukke zaal. Op is op, en rust vult de voorraad langzaam weer aan.`,
     inCultuur: 'lange programma\'s zonder pauze, lang staan of in de rij, grote afstanden binnen een gebouw, geen plek om te zitten, en kaartjes die je niet kunt omruilen als je die dag niet kunt.',
     watHelpt: 'zitplekken en rustruimtes, pauzes, korte afstanden of vervoer ter plekke, vooraf duidelijkheid over duur en afstanden, flexibele of terug te betalen kaartjes, en soms een online-alternatief.',
   },
@@ -73,7 +73,7 @@ const bronnen = [
   { titel: 'Cijfers over beperkingen', bron: 'CBS, Emancipatiemonitor 2024', url: 'https://longreads.cbs.nl/emancipatiemonitor-2024/leven-met-beperkingen/' },
   { titel: 'VN-verdrag Handicap', bron: 'College voor de Rechten van de Mens', url: 'https://www.mensenrechten.nl/themas/rechten-van-mensen-met-een-beperking' },
   { titel: 'Uitleg over beperkingen', bron: 'HandicapNL', url: 'https://handicap.nl/wat-is-een-handicap-en-welke-zijn-er-dan-allemaal/' },
-  { titel: 'Prikkelgevoeligheid en neurodiversiteit', bron: 'Jenara Nerenberg — Divergent Mind', url: 'https://greatergood.berkeley.edu/article/item/how_to_deal_with_sensory_overload_as_a_sensitive_person' },
+  { titel: 'Prikkelgevoeligheid en neurodiversiteit', bron: 'Jenara Nerenberg, Divergent Mind', url: 'https://greatergood.berkeley.edu/article/item/how_to_deal_with_sensory_overload_as_a_sensitive_person' },
   { titel: 'Neurodivergentie en radicale inclusie', bron: 'Code Diversiteit & Inclusie', url: 'https://codedi.nl/neurodivergentie-is-breder-dan-je-denkt-een-pleidooi-voor-radicale-inclusie' },
   { titel: 'Energiebeperking en de lepelmetafoor', bron: 'Wikipedia', url: 'https://nl.wikipedia.org/wiki/Lepelmetafoor' },
   { titel: 'Psychische gezondheid en destigmatisering', bron: 'Samen Sterk Zonder Stigma', url: 'https://samensterkzonderstigma.nl' },

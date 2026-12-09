@@ -158,7 +158,7 @@ export const module1 = {
         toelichting: 'Kies één verandering (of meerdere) die bij jouw werk past. Is het een aanpassing achteraf, of een keuze vanaf het begin?',
         placeholder: 'Beschrijf welke verandering je zou willen doorvoeren...',
         voorbeeldenBlok: {
-          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu — wat jij bedenkt mag kleiner, groter of heel anders zijn.',
+          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu, wat jij bedenkt mag kleiner, groter of heel anders zijn.',
           groepen: [
             {
               titel: 'Achteraf toegankelijk maken',
@@ -204,7 +204,7 @@ export const module1 = {
           { titel: 'Creative access en de aesthetics of access', bron: 'Graeae Theatre', url: 'https://graeae.org/project/aesthetics-of-access/' },
           { titel: 'Christine Sun Kim, werk en achtergrond', bron: 'Art21 & Whitney Museum', url: 'https://art21.org/artist/christine-sun-kim/' },
           { titel: 'Christine Sun Kim solo-overzicht', bron: 'Whitney Museum', url: 'https://whitney.org/exhibitions/christine-sun-kim-all-day-all-night' },
-          { titel: 'Het begrip Deaf gain', bron: 'Bauman & Murray — University of Minnesota Press', url: 'https://www.upress.umn.edu/9780816691227/deaf-gain/' },
+          { titel: 'Het begrip Deaf gain', bron: 'Bauman & Murray, University of Minnesota Press', url: 'https://www.upress.umn.edu/9780816691227/deaf-gain/' },
           { titel: 'De twaalf diversiteitsfactoren', bron: 'Diversiteitsvlechtwerk, Movisie', url: 'https://www.movisie.nl/publicatie/diversiteitsvlechtwerk' },
           { titel: 'Eerlijk belonen van expertise', bron: 'Fair Practice Code', url: 'https://fairpracticecode.nl/' },
           { titel: 'Passende vergoeding voor ervaringsdeskundigen', bron: 'Movisie', url: 'https://www.movisie.nl/publicatie/gelijke-waardering-passende-vergoeding-kracht-ervaringsdeskundigheid' },
@@ -222,7 +222,7 @@ export const module1 = {
         titel: 'Zo doen anderen het',
         items: [
           { titel: 'Culturele organisaties langs de vier P\'s', bron: 'Inspiratie & tips, Code D&I', url: 'https://codedi.nl/inspiratie-tips' },
-          { titel: 'HNTonbeperkt — toegankelijk theater in Den Haag', bron: 'Het Nationale Theater', url: 'https://www.hnt.nl/nl/hntonbeperkt-rs38' },
+          { titel: 'HNTonbeperkt, toegankelijk theater in Den Haag', bron: 'Het Nationale Theater', url: 'https://www.hnt.nl/nl/hntonbeperkt-rs38' },
           { titel: 'Romans herschreven in duidelijke taal', bron: 'Uitgeverij Eenvoudig Communiceren', url: 'https://www.eenvoudigcommuniceren.nl/' },
           { titel: 'Materiaal voor inclusieve musea', bron: 'STUDIO i', url: 'https://studio-inclusie.nl/' },
           { titel: 'Opdrachten voor kunstenaars met een beperking', bron: 'Unlimited (UK)', url: 'https://weareunlimited.org.uk/' },

@@ -93,7 +93,7 @@ function Dashboard() {
             Hallo, {profiel.naam}!
           </h1>
           <p style={{ color: '#444', margin: 0, fontSize: '0.95rem', lineHeight: '1.6' }}>
-            {afgerond === 0 ? `Begin met "${jouwModuleTitel}" — de module die het beste past bij jouw discipline.` : afgerond === 4 ? 'Je hebt alle modules afgerond. Indrukwekkend!' : `Je hebt ${afgerond} van de 4 modules afgerond. Goed bezig!`}
+            {afgerond === 0 ? `Begin met "${jouwModuleTitel}", de module die het beste past bij jouw discipline.` : afgerond === 4 ? 'Je hebt alle modules afgerond. Indrukwekkend!' : `Je hebt ${afgerond} van de 4 modules afgerond. Goed bezig!`}
           </p>
         </div>
 

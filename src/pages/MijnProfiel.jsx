@@ -14,7 +14,7 @@ const groenDark = '#1A3080'
 
 const profielOmschrijving = {
   Ontdekker:       { icoon: '🌱', tekst: 'Je staat aan het begin van je toegankelijkheidsreis. Nieuwsgierigheid is de beste start.' },
-  Kijker:          { icoon: '👀', tekst: 'Je ziet al dat toegankelijkheid belangrijk is — en ontdekt steeds meer details.' },
+  Kijker:          { icoon: '👀', tekst: 'Je ziet al dat toegankelijkheid belangrijk is, en ontdekt steeds meer details.' },
   Drempelverlager: { icoon: '🚪', tekst: 'Je houdt actief rekening met toegankelijkheid in je werk en maakt al verschil.' },
   Voorloper:       { icoon: '⭐', tekst: 'Toegankelijkheid zit al stevig in jouw denken en doen. Nu kun je anderen inspireren.' },
 }
@@ -132,7 +132,7 @@ function MijnProfiel() {
               return (
                 <div key={letter} style={{ display: 'flex', alignItems: 'center', gap: '6px', padding: '5px 12px', borderRadius: '20px', background: '#E0F5F4', border: mijnLetter === letter ? `2px solid ${groenDark}` : '1.5px solid transparent' }}>
                   <Icoon size={16} stroke={1.7} color={groenDark} />
-                  <span style={{ fontSize: '12px', fontWeight: mijnLetter === letter ? '700' : '500', color: groenDark }}>{letter} — {d.label}</span>
+                  <span style={{ fontSize: '12px', fontWeight: mijnLetter === letter ? '700' : '500', color: groenDark }}>{letter}: {d.label}</span>
                   {mijnLetter === letter && <span style={{ fontSize: '10px', background: groenDark, color: 'white', padding: '1px 6px', borderRadius: '10px', fontWeight: '700' }}>jij</span>}
                 </div>
               )
@@ -152,7 +152,7 @@ function MijnProfiel() {
               <div key={module.nr} style={{ borderTop: '1px solid #eee', paddingTop: '1.25rem', marginTop: '1.25rem', opacity: isGedaan ? 1 : 0.45 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: isGedaan ? '1rem' : '0' }}>
                   <span style={{ fontSize: '0.78rem', fontWeight: '700', color: isGedaan ? groen : '#aaa' }}>{isGedaan ? '✓' : '○'}</span>
-                  <h3 style={{ margin: 0, fontSize: '0.95rem', color: '#1a1a1a', fontWeight: '600' }}>Module {module.nr} — {module.titel}</h3>
+                  <h3 style={{ margin: 0, fontSize: '0.95rem', color: '#1a1a1a', fontWeight: '600' }}>Module {module.nr}: {module.titel}</h3>
                 </div>
                 {!isGedaan && <p style={{ margin: '0.4rem 0 0 1.2rem', fontSize: '0.82rem', color: '#aaa' }}>Nog niet afgerond</p>}
                 {isGedaan && modReflecties && (

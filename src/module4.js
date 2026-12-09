@@ -202,7 +202,7 @@ export const module4 = {
         toelichting: 'Kies een of meer veranderingen die bij jouw werk passen. Regel je iets voor de dag zelf, of vanaf het begin?',
         placeholder: 'Beschrijf welke verandering je zou willen doorvoeren...',
         voorbeeldenBlok: {
-          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu — wat jij bedenkt mag kleiner, groter of heel anders zijn.',
+          intro: 'Voorbeelden, van klein tot ingrijpend. Geen menu, wat jij bedenkt mag kleiner, groter of heel anders zijn.',
           groepen: [
             {
               titel: 'Voor de dag zelf',
@@ -258,7 +258,7 @@ export const module4 = {
       {
         titel: 'Waar deze tekst op is gebaseerd',
         items: [
-          { titel: 'Erbij kunnen, meedoen en beleven, en veilig weg kunnen (masterclass Wegwijs in toegankelijkheid, Marianne Dijkshoorn, 8 oktober 2026). Zie ook', bron: 'Werken aan toegankelijkheid — dubbelinterview met Motel Mozaïque, Rotterdam Festivals', url: 'https://www.rotterdamfestivals.nl/media/poolxd2v/dubbelinterview-momo-toegankelijkheid-def.pdf' },
+          { titel: 'Erbij kunnen, meedoen en beleven, en veilig weg kunnen (masterclass Wegwijs in toegankelijkheid, Marianne Dijkshoorn, 8 oktober 2026). Zie ook', bron: 'Werken aan toegankelijkheid, dubbelinterview met Motel Mozaïque, Rotterdam Festivals', url: 'https://www.rotterdamfestivals.nl/media/poolxd2v/dubbelinterview-momo-toegankelijkheid-def.pdf' },
           { titel: 'Toiletten die als opslag dienen en deuren die te zwaar zijn', bron: 'Accessibility at events is the heart of hospitality, Publique', url: 'https://www.publique.nl/nieuws/accessibility-at-events-is-the-heart-of-hospitality' },
           { titel: 'Hoe Battersea Arts Centre een relaxed gebouw werd', bron: 'Case study, British Council', url: 'https://arts.britishcouncil.org/resources/case-study-creating-worlds-first-relaxed-venue' },
           { titel: 'Battersea Arts Centre wordt eerste Relaxed Venue', bron: 'Theatre South East', url: 'https://theatresoutheast.com/battersea-arts-centre-becomes-the-worlds-first-relaxed-venue/' },
