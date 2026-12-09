@@ -6,7 +6,7 @@ import { doc, getDoc } from 'firebase/firestore'
 import { useNavigate } from 'react-router-dom'
 import logo from '../assets/InCultuur-community.webp'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 function Login() {

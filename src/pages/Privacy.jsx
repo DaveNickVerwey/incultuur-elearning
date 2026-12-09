@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import Sidebar from '../components/Sidebar'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 function Privacy() {

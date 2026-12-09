@@ -5,7 +5,7 @@ import { doc, setDoc } from 'firebase/firestore'
 import { useNavigate } from 'react-router-dom'
 import theaterFoto from '../assets/theater.jpg'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 const naamNetjes = (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase()
@@ -97,15 +97,15 @@ function Profiel() {
 
               <div style={{ display: 'grid', gridTemplateColumns: isMobiel ? '1fr' : '1fr 1fr', gap: '1rem', marginBottom: '1rem' }}>
                 <div>
-                  <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Voornaam *</label>
-                  <input name="naam" value={form.naam} onChange={handleChange} required placeholder="Voornaam"
+                  <label htmlFor="profiel-naam" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Voornaam *</label>
+                  <input id="profiel-naam" name="naam" value={form.naam} onChange={handleChange} required placeholder="Voornaam"
                     style={{ width: '100%', padding: '0.7rem', border: '1.5px solid #ddd', borderRadius: '8px', fontSize: '0.95rem', outline: 'none', boxSizing: 'border-box' }}
                     onFocus={(e) => e.target.style.borderColor = groen}
                     onBlur={(e) => e.target.style.borderColor = '#ddd'} />
                 </div>
                 <div>
-                  <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Achternaam *</label>
-                  <input name="achternaam" value={form.achternaam} onChange={handleChange} required placeholder="Achternaam"
+                  <label htmlFor="profiel-achternaam" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Achternaam *</label>
+                  <input id="profiel-achternaam" name="achternaam" value={form.achternaam} onChange={handleChange} required placeholder="Achternaam"
                     style={{ width: '100%', padding: '0.7rem', border: '1.5px solid #ddd', borderRadius: '8px', fontSize: '0.95rem', outline: 'none', boxSizing: 'border-box' }}
                     onFocus={(e) => e.target.style.borderColor = groen}
                     onBlur={(e) => e.target.style.borderColor = '#ddd'} />
@@ -113,16 +113,16 @@ function Profiel() {
               </div>
 
               <div style={{ marginBottom: '1rem' }}>
-                <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Organisatie *</label>
-                <input name="organisatie" value={form.organisatie} onChange={handleChange} required placeholder="Naam van je organisatie"
+                <label htmlFor="profiel-organisatie" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Organisatie *</label>
+                <input id="profiel-organisatie" name="organisatie" value={form.organisatie} onChange={handleChange} required placeholder="Naam van je organisatie"
                   style={{ width: '100%', padding: '0.7rem', border: '1.5px solid #ddd', borderRadius: '8px', fontSize: '0.95rem', outline: 'none', boxSizing: 'border-box' }}
                   onFocus={(e) => e.target.style.borderColor = groen}
                   onBlur={(e) => e.target.style.borderColor = '#ddd'} />
               </div>
 
               <div style={{ marginBottom: '1.75rem' }}>
-                <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Jouw discipline / vakgebied *</label>
-                <select name="discipline" value={form.discipline} onChange={handleChange} required
+                <label htmlFor="profiel-discipline" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Jouw discipline / vakgebied *</label>
+                <select id="profiel-discipline" name="discipline" value={form.discipline} onChange={handleChange} required
                   style={{ width: '100%', padding: '0.75rem', border: '1.5px solid #ddd', borderRadius: '8px', fontSize: '0.95rem', outline: 'none', boxSizing: 'border-box', background: 'white', fontFamily: 'system-ui' }}
                   onFocus={(e) => e.target.style.borderColor = groen}
                   onBlur={(e) => e.target.style.borderColor = '#ddd'}>
@@ -157,7 +157,7 @@ function Profiel() {
                 <input type="range" min="1" max="10" value={form.kennisNiveauStart}
                   onChange={(e) => setForm({ ...form, kennisNiveauStart: e.target.value })}
                   style={{ width: '100%', accentColor: groen, cursor: 'pointer' }} />
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10px', color: '#888', marginTop: '4px' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10px', color: '#6b6b6b', marginTop: '4px' }}>
                   {[1,2,3,4,5,6,7,8,9,10].map((n) => (<span key={n}>{n}</span>))}
                 </div>
               </div>

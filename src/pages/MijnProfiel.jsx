@@ -9,7 +9,7 @@ import { modulesData } from '../modulesData'
 import { doelgroepSymbolen, rolNaarLetter } from './TipsEnTools'
 import { doelgroepIconen } from '../components/doelgroepIconen'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 const profielOmschrijving = {
@@ -154,7 +154,7 @@ function MijnProfiel() {
                   <span style={{ fontSize: '0.78rem', fontWeight: '700', color: isGedaan ? groen : '#aaa' }}>{isGedaan ? '✓' : '○'}</span>
                   <h3 style={{ margin: 0, fontSize: '0.95rem', color: '#1a1a1a', fontWeight: '600' }}>Module {module.nr}: {module.titel}</h3>
                 </div>
-                {!isGedaan && <p style={{ margin: '0.4rem 0 0 1.2rem', fontSize: '0.82rem', color: '#aaa' }}>Nog niet afgerond</p>}
+                {!isGedaan && <p style={{ margin: '0.4rem 0 0 1.2rem', fontSize: '0.82rem', color: '#6b6b6b' }}>Nog niet afgerond</p>}
                 {isGedaan && modReflecties && (
                   <div style={{ marginLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                     {module.reflectieVragen.map((vraag) => {
@@ -168,7 +168,7 @@ function MijnProfiel() {
                       )
                     })}
                     {modReflecties.actie && (
-                      <div style={{ background: '#EFEDFC', borderRadius: '8px', padding: '0.875rem 1rem', borderLeft: '3px solid #6B5ECC' }}>
+                      <div style={{ background: '#EFEDFC', borderRadius: '8px', padding: '0.875rem 1rem', borderLeft: '3px solid #5A4DBF' }}>
                         <p style={{ margin: '0 0 0.4rem', fontSize: '0.8rem', fontWeight: '600', color: '#3D3280' }}>Mijn actie-opdracht</p>
                         <p style={{ margin: 0, fontSize: '0.875rem', color: '#444', lineHeight: '1.65' }}>{module.actieOpdracht.prefix} {modReflecties.actie}</p>
                       </div>
@@ -186,21 +186,21 @@ function MijnProfiel() {
             <h2 style={{ color: '#1a1a1a', marginTop: 0, marginBottom: '1.5rem', fontSize: '1.1rem' }}>Persoonlijke gegevens</h2>
             <div style={{ display: 'grid', gridTemplateColumns: isMobiel ? '1fr' : '1fr 1fr', gap: '1rem', marginBottom: '1rem' }}>
               <div>
-                <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Voornaam</label>
-                <input name="naam" value={form.naam} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
+                <label htmlFor="mijnprofiel-naam" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Voornaam</label>
+                <input id="mijnprofiel-naam" name="naam" value={form.naam} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
               </div>
               <div>
-                <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Achternaam</label>
-                <input name="achternaam" value={form.achternaam} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
+                <label htmlFor="mijnprofiel-achternaam" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Achternaam</label>
+                <input id="mijnprofiel-achternaam" name="achternaam" value={form.achternaam} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
               </div>
             </div>
             <div style={{ marginBottom: '1rem' }}>
-              <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Organisatie</label>
-              <input name="organisatie" value={form.organisatie} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
+              <label htmlFor="mijnprofiel-organisatie" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Organisatie</label>
+              <input id="mijnprofiel-organisatie" name="organisatie" value={form.organisatie} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
             </div>
             <div>
-              <label style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Functie</label>
-              <input name="functie" value={form.functie} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
+              <label htmlFor="mijnprofiel-functie" style={{ fontSize: '0.85rem', color: '#555', display: 'block', marginBottom: '0.4rem' }}>Functie</label>
+              <input id="mijnprofiel-functie" name="functie" value={form.functie} onChange={handleChange} required style={{ width: '100%', padding: '0.65rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.95rem' }} />
             </div>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1.5rem' }}>

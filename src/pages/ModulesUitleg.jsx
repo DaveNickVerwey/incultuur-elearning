@@ -5,7 +5,7 @@ import { doc, setDoc } from 'firebase/firestore'
 import { useNavigate } from 'react-router-dom'
 import theaterFoto from '../assets/theater.jpg'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 const modules = [
@@ -60,7 +60,7 @@ function ModulesUitleg() {
             <div key={m.nr} style={{ background: '#E0F5F4', borderRadius: '12px', padding: '1.1rem 1.25rem' }}>
               <div style={{ display: 'flex', alignItems: 'baseline', gap: '6px', marginBottom: '3px', flexWrap: 'wrap' }}>
                 <span style={{ fontSize: '0.82rem', fontWeight: '700', color: groen }}>{m.nr}.</span>
-                <h3 style={{ margin: 0, color: groenDark, fontSize: '1rem', fontWeight: '700' }}>{m.titel}</h3>
+                <h2 style={{ margin: 0, color: groenDark, fontSize: '1rem', fontWeight: '700' }}>{m.titel}</h2>
               </div>
               <p style={{ margin: 0, color: '#333', fontSize: '0.88rem', lineHeight: '1.55' }}>{m.omschrijving}</p>
             </div>
@@ -69,7 +69,7 @@ function ModulesUitleg() {
 
         {/* Samen één complete boost */}
         <div style={{ background: 'white', border: `1.5px solid ${groen}30`, borderRadius: '12px', padding: '1.25rem', marginBottom: '2rem' }}>
-          <h3 style={{ margin: '0 0 0.5rem', color: groenDark, fontSize: '1rem' }}>Samen één complete boost</h3>
+          <h2 style={{ margin: '0 0 0.5rem', color: groenDark, fontSize: '1rem' }}>Samen één complete boost</h2>
           <p style={{ color: '#444', lineHeight: '1.65', margin: 0, fontSize: '0.9rem' }}>
             Elke module biedt een eigen perspectief. Samen laten ze zien hoe toegankelijkheid en inclusie samenkomen in cultuur, communicatie, organisatie en publieksbeleving. Zo ontdek je hoe iedere rol het verschil kan maken.
           </p>

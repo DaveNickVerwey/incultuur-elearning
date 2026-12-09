@@ -6,8 +6,9 @@ import { useNavigate, useParams } from 'react-router-dom'
 import theaterFoto from '../assets/theater.jpg'
 import logoCommunity from '../assets/InCultuur-community.webp'
 import logoDenHaag from '../assets/logo-denhaag.webp'
+import { uitklapProps } from '../components/uitklap'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 const beperkingen = [
@@ -200,12 +201,12 @@ function Basiskennis() {
 
             {/* Uitklapbare sociale benadering */}
             <div style={{ background: '#EFEDFC', borderRadius: '10px', marginBottom: '2rem', border: '1px solid #d4cff2', overflow: 'hidden' }}>
-              <div onClick={() => setToonSociaal(!toonSociaal)} style={{ padding: '0.875rem 1.25rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+              <div {...uitklapProps(toonSociaal, () => setToonSociaal(!toonSociaal))} style={{ padding: '0.875rem 1.25rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                 <div style={{ flex: 1 }}>
-                  <div style={{ fontSize: '0.7rem', fontWeight: '700', color: '#6B5ECC', letterSpacing: '0.07em', textTransform: 'uppercase', marginBottom: '2px' }}>Meer weten</div>
+                  <div style={{ fontSize: '0.7rem', fontWeight: '700', color: '#5A4DBF', letterSpacing: '0.07em', textTransform: 'uppercase', marginBottom: '2px' }}>Meer weten</div>
                   <div style={{ fontSize: '0.9rem', color: '#3D3280', fontWeight: '600' }}>De sociale benadering van beperking</div>
                 </div>
-                <span style={{ color: '#6B5ECC', fontSize: '1.25rem', fontWeight: '700' }}>{toonSociaal ? '−' : '+'}</span>
+                <span aria-hidden="true" style={{ color: '#5A4DBF', fontSize: '1.25rem', fontWeight: '700' }}>{toonSociaal ? '−' : '+'}</span>
               </div>
               {toonSociaal && (
                 <div style={{ padding: '0 1.25rem 1.25rem', borderTop: '1px solid rgba(107,94,204,0.2)' }}>
@@ -230,7 +231,7 @@ function Basiskennis() {
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginBottom: '2rem' }}>
               {beperkingen.map((b, i) => (
                 <div key={i} style={{ background: '#f0fafa', borderRadius: '10px', borderLeft: `3px solid ${groen}`, overflow: 'hidden' }}>
-                  <div onClick={() => toggle(i)} style={{ padding: '0.875rem 1.1rem', cursor: 'pointer' }}>
+                  <div {...uitklapProps(!!uitgeklapt[i], () => toggle(i))} style={{ padding: '0.875rem 1.1rem', cursor: 'pointer' }}>
                     <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
                       <div style={{ width: '22px', height: '22px', borderRadius: '50%', background: groen, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.72rem', fontWeight: '700', flexShrink: 0, marginTop: '2px' }}>
                         {i + 1}
@@ -242,7 +243,7 @@ function Basiskennis() {
                           <strong style={{ color: groen }}>Wat helpt:</strong> {b.helpt}
                         </p>
                       </div>
-                      <span style={{ color: groen, fontSize: '1.1rem', fontWeight: '700', flexShrink: 0 }}>{uitgeklapt[i] ? '−' : '+'}</span>
+                      <span aria-hidden="true" style={{ color: groen, fontSize: '1.1rem', fontWeight: '700', flexShrink: 0 }}>{uitgeklapt[i] ? '−' : '+'}</span>
                     </div>
                   </div>
                   {uitgeklapt[i] && (
@@ -287,7 +288,7 @@ function Basiskennis() {
                     {i + 1}
                   </div>
                   <div style={{ flex: 1, minWidth: 0 }}>
-                    <h3 style={{ margin: '0 0 0.5rem', color: groenDark, fontSize: '0.98rem', fontWeight: '700', lineHeight: '1.35' }}>{inz.titel}</h3>
+                    <h2 style={{ margin: '0 0 0.5rem', color: groenDark, fontSize: '0.98rem', fontWeight: '700', lineHeight: '1.35' }}>{inz.titel}</h2>
                     <p style={{ margin: 0, color: '#444', lineHeight: '1.65', fontSize: '0.9rem' }}>{inz.tekst}</p>
                   </div>
                 </div>

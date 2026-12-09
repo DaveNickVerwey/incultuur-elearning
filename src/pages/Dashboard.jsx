@@ -11,7 +11,7 @@ import module2Foto from '../assets/module2.jpg'
 import module3Foto from '../assets/module3.jpg'
 import module4Foto from '../assets/module4.jpg'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 const moduleIconen = { 1: IconCultuur, 2: IconBereik, 3: IconSamenwerking, 4: IconMogelijkheden }
@@ -124,8 +124,8 @@ function Dashboard() {
             <p style={{ color: '#666', fontSize: '0.88rem', marginBottom: '1.5rem', lineHeight: '1.6' }}>We zijn benieuwd naar jouw ervaring. Je antwoorden helpen ons de InCultuur Boost te verbeteren.</p>
             {feedbackVragen.map((vraag, i) => (
               <div key={vraag.id} style={{ marginBottom: '1.25rem' }}>
-                <label style={{ display: 'block', fontSize: '0.9rem', fontWeight: '600', color: '#1a1a1a', marginBottom: '0.5rem' }}>{i + 1}. {vraag.vraag}</label>
-                <textarea value={feedback[vraag.id]} onChange={(e) => setFeedback({ ...feedback, [vraag.id]: e.target.value })} rows={3} placeholder="Jouw antwoord..." style={{ width: '100%', padding: '0.75rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.92rem', fontFamily: 'system-ui, sans-serif', resize: 'vertical', lineHeight: '1.6', color: '#333', outline: 'none', boxSizing: 'border-box' }} onFocus={(e) => e.target.style.borderColor = groen} onBlur={(e) => e.target.style.borderColor = '#e0e0e0'} />
+                <label htmlFor={`feedback-${vraag.id}`} style={{ display: 'block', fontSize: '0.9rem', fontWeight: '600', color: '#1a1a1a', marginBottom: '0.5rem' }}>{i + 1}. {vraag.vraag}</label>
+                <textarea id={`feedback-${vraag.id}`} value={feedback[vraag.id]} onChange={(e) => setFeedback({ ...feedback, [vraag.id]: e.target.value })} rows={3} placeholder="Jouw antwoord..." style={{ width: '100%', padding: '0.75rem', border: '1.5px solid #e0e0e0', borderRadius: '8px', fontSize: '0.92rem', fontFamily: 'system-ui, sans-serif', resize: 'vertical', lineHeight: '1.6', color: '#333', outline: 'none', boxSizing: 'border-box' }} onFocus={(e) => e.target.style.borderColor = groen} onBlur={(e) => e.target.style.borderColor = '#e0e0e0'} />
               </div>
             ))}
             <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
@@ -193,7 +193,7 @@ function Dashboard() {
                 <div style={{ height: isFirst ? '160px' : '188px', position: 'relative', overflow: 'hidden', display: 'block', fontSize: 0, flexShrink: 0 }}>
                   <img
                     src={fotoMap[module.nr]}
-                    alt={module.titel}
+                    alt=""
                     style={{ width: '100%', height: '100%', objectFit: 'cover', filter: !unlocked ? 'grayscale(80%)' : 'none' }}
                   />
                   <div style={{ position: 'absolute', inset: 0, background: afgerondStatus ? 'rgba(26,48,128,0.6)' : !unlocked ? 'rgba(0,0,0,0.5)' : 'rgba(26,48,128,0.25)' }} />
@@ -211,7 +211,17 @@ function Dashboard() {
 
                 {/* Body */}
                 <div style={{ padding: '1.25rem', flex: 1, display: 'flex', flexDirection: 'column' }}>
-                  <h2 style={{ margin: '0 0 0.3rem', color: '#1a1a1a', fontSize: '1.05rem', fontWeight: '700', lineHeight: '1.25' }}>{module.titel}</h2>
+                  <h2 style={{ margin: '0 0 0.3rem', color: '#1a1a1a', fontSize: '1.05rem', fontWeight: '700', lineHeight: '1.25' }}>
+                    {unlocked ? (
+                      <a
+                        href={`/module/${module.nr}`}
+                        onClick={(e) => { e.preventDefault(); e.stopPropagation(); navigate(`/module/${module.nr}`) }}
+                        style={{ color: 'inherit', textDecoration: 'none' }}
+                      >
+                        {module.titel}
+                      </a>
+                    ) : module.titel}
+                  </h2>
                   <p style={{ margin: '0 0 0.5rem', color: '#444', fontSize: '0.88rem', fontStyle: 'italic', lineHeight: '1.4' }}>{module.subtitel}</p>
                   <p style={{ margin: '0 0 0.75rem', color: '#666', fontSize: '0.82rem', lineHeight: '1.55' }}>{module.doelgroep}</p>
                   <div style={{ height: '3px', background: '#ddd', borderRadius: '2px', overflow: 'hidden', marginTop: 'auto' }}>

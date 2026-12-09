@@ -5,7 +5,7 @@ import { doc, getDoc } from 'firebase/firestore'
 import Sidebar from '../components/Sidebar'
 import { doelgroepIconen } from '../components/doelgroepIconen'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 export const doelgroepSymbolen = {
@@ -192,7 +192,7 @@ function TipsEnTools() {
                       <div style={{ fontSize: isMobiel ? '13px' : '14px', fontWeight: '600', color: groenDark, marginBottom: '3px', lineHeight: '1.35' }}>
                         {tip.titel}
                       </div>
-                      <div style={{ fontSize: '10px', color: '#888', textTransform: 'uppercase', fontWeight: '600', letterSpacing: '0.05em' }}>
+                      <div style={{ fontSize: '10px', color: '#6b6b6b', textTransform: 'uppercase', fontWeight: '600', letterSpacing: '0.05em' }}>
                         {type.label}
                       </div>
                     </div>
@@ -242,7 +242,7 @@ function TipsEnTools() {
           </div>
 
           {gefilterdeTips.length === 0 && (
-            <div style={{ textAlign: 'center', padding: '3rem', color: '#888' }}>
+            <div style={{ textAlign: 'center', padding: '3rem', color: '#6b6b6b' }}>
               Geen tips gevonden voor dit filter.
             </div>
           )}

@@ -36,6 +36,14 @@ npm run preview   # productiebuild lokaal bekijken
 npm run lint      # ESLint
 ```
 
+### Toegankelijkheid testen
+
+```bash
+npm run preview:a11y
+```
+
+Dit start een testversie op http://localhost:4173 waarin Firebase is vervangen door een nep-gebruiker (`a11y/mocks/`). Zo kun je ook de pagina's achter de login meten met Lighthouse of axe, zonder in te loggen en zonder echte data aan te raken. Doel: score 100 op toegankelijkheid, op mobiel en desktop.
+
 ## Deployen
 
 **Een push naar `main` staat binnen ongeveer een minuut live op incultuurboost.nl.**
@@ -100,9 +108,9 @@ Firestore-collectie `gebruikers`: één document per gebruiker (sleutel is de `u
 
 | Naam | Waarde | Gebruik |
 |---|---|---|
-| `groen` | `#00A99D` | Primaire kleur. Haalt WCAG AA niet als tekstkleur, gebruik `groenDark` voor lopende tekst |
+| `groen` | `#00796F` | Primaire kleur (was `#00A99D`, dat haalde het contrast niet) |
 | `groenDark` | `#1A3080` | Donkerblauw, ook voor tekst |
-| Actie-oranje | `#E67E22` | Actie-scherm in modules |
+| Actie-oranje | `#E67E22` / `#A84F00` | Actie-scherm: licht voor randen, donker voor tekst en knoppen |
 | Achtergrond | `#f4f2ee` | Warme crème |
 | TIP | `#FDF0DC` | Kader, geel |
 | VOORBEELD | `#E0F5F4` | Kader, teal |

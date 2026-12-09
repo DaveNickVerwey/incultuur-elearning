@@ -5,7 +5,7 @@ import { doc, getDoc, setDoc } from 'firebase/firestore'
 import { useNavigate } from 'react-router-dom'
 import theaterFoto from '../assets/theater.jpg'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 const vragen = [
@@ -124,7 +124,7 @@ function Welkom() {
         )}
 
         <div style={{ marginBottom: '1.5rem' }}>
-          <div style={{ fontSize: '0.8rem', color: '#888', marginBottom: '0.5rem', fontWeight: '600', letterSpacing: '0.05em' }}>
+          <div style={{ fontSize: '0.8rem', color: '#6b6b6b', marginBottom: '0.5rem', fontWeight: '600', letterSpacing: '0.05em' }}>
             VRAAG {huidigeVraag + 1} VAN {vragen.length}
           </div>
           <h2 style={{ margin: 0, color: '#1a1a1a', fontSize: isMobiel ? '1.1rem' : '1.2rem', lineHeight: '1.4', fontWeight: '600' }}>

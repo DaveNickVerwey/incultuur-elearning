@@ -4,8 +4,9 @@ import { useAuthState } from 'react-firebase-hooks/auth'
 import { doc, getDoc } from 'firebase/firestore'
 import { useNavigate } from 'react-router-dom'
 import Sidebar from '../components/Sidebar'
+import { uitklapProps } from '../components/uitklap'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 const beperkingenUitgebreid = [
@@ -147,13 +148,13 @@ function Verdieping() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginBottom: '2rem' }}>
           {beperkingenUitgebreid.map((b) => (
             <div key={b.nr} style={{ background: 'white', borderRadius: '12px', boxShadow: '0 1px 3px rgba(0,0,0,0.06)', overflow: 'hidden' }}>
-              <div onClick={() => toggle(b.nr)}
+              <div {...uitklapProps(!!uitgeklapt[b.nr], () => toggle(b.nr))}
                 style={{ padding: '1rem 1.25rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                 <div style={{ width: '28px', height: '28px', borderRadius: '50%', background: groen, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '0.82rem', fontWeight: '700', flexShrink: 0 }}>
                   {b.nr}
                 </div>
                 <h3 style={{ margin: 0, color: groenDark, fontSize: '1rem', fontWeight: '700', flex: 1 }}>{b.titel}</h3>
-                <span style={{ color: groen, fontSize: '1.1rem' }}>{uitgeklapt[b.nr] ? '−' : '+'}</span>
+                <span aria-hidden="true" style={{ color: groen, fontSize: '1.1rem' }}>{uitgeklapt[b.nr] ? '−' : '+'}</span>
               </div>
               {uitgeklapt[b.nr] && (
                 <div style={{ padding: '0 1.25rem 1.25rem', borderTop: '1px solid #f0f0f0' }}>

@@ -5,7 +5,7 @@ import { doc, getDoc, setDoc } from 'firebase/firestore'
 import Sidebar from '../components/Sidebar'
 
 const blauw = '#012c75'
-const groen = '#039aa3'
+const groen = '#00796F'
 
 const stappen = [
   {

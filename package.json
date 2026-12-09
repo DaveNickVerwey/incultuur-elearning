@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:a11y": "vite build -c vite.a11y.config.js",
+    "preview:a11y": "vite build -c vite.a11y.config.js && vite preview -c vite.a11y.config.js"
   },
   "dependencies": {
     "firebase": "^12.12.1",

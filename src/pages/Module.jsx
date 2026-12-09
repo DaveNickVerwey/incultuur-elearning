@@ -10,11 +10,12 @@ import module2Foto from '../assets/module2.jpg'
 import module3Foto from '../assets/module3.jpg'
 import module4Foto from '../assets/module4.jpg'
 import christineSunKim from '../assets/christine-sun-kim.webp'
+import { uitklapProps } from '../components/uitklap'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 const actieKleur = '#E67E22'       // warm oranje voor actie-scherm
-const actieKleurDark = '#C05F0A'   // donker oranje voor koppen in actie-scherm
+const actieKleurDark = '#A84F00'   // donker oranje voor koppen in actie-scherm
 const actieAchtergrond = '#FFF8EC' // zachtgele achtergrond voor actie-scherm
 
 const fotoMap = { 1: module1Foto, 2: module2Foto, 3: module3Foto, 4: module4Foto }
@@ -69,7 +70,7 @@ const kaderCss = `
 /* Opbrengst-paragraaf binnen rol-tekst */
 p.opbrengst {
   background: #f0fafa;
-  border-left: 3px solid #00A99D;
+  border-left: 3px solid #00796F;
   padding: 0.85rem 1rem;
   border-radius: 6px;
   margin-top: 1.25rem !important;
@@ -405,14 +406,14 @@ function Module() {
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', marginBottom: '2rem' }}>
                     {module.intro.disciplineUitklap.items.map((item, i) => (
                       <div key={i} style={{ background: '#EFEDFC', borderRadius: '10px', border: '1px solid #d4cff2', overflow: 'hidden' }}>
-                        <div onClick={() => toggleDiscipline(i)} style={{ padding: '0.85rem 1.1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                        <div {...uitklapProps(!!disciplineOpen[i], () => toggleDiscipline(i))} style={{ padding: '0.85rem 1.1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                           <div style={{ flex: 1, fontSize: '0.92rem', color: '#3D3280', fontWeight: '600' }}>{item.titel}</div>
-                          <span style={{ color: '#6B5ECC', fontSize: '1.2rem', fontWeight: '700' }}>{disciplineOpen[i] ? '−' : '+'}</span>
+                          <span aria-hidden="true" style={{ color: '#5A4DBF', fontSize: '1.2rem', fontWeight: '700' }}>{disciplineOpen[i] ? '−' : '+'}</span>
                         </div>
                         {disciplineOpen[i] && (
                           <div style={{ padding: '0 1.1rem 1.1rem', borderTop: '1px solid rgba(107,94,204,0.2)' }}>
                             <HTMLtekst tekst={item.tekst} style={{ margin: '0.75rem 0 0.75rem', color: '#333', lineHeight: '1.7', fontSize: '0.88rem' }} />
-                            <p style={{ margin: 0, color: '#6B5ECC', lineHeight: '1.6', fontSize: '0.82rem', fontStyle: 'italic', borderTop: '1px dashed rgba(107,94,204,0.3)', paddingTop: '0.75rem' }}>{module.intro.disciplineUitklap.afsluiter}</p>
+                            <p style={{ margin: 0, color: '#5A4DBF', lineHeight: '1.6', fontSize: '0.82rem', fontStyle: 'italic', borderTop: '1px dashed rgba(107,94,204,0.3)', paddingTop: '0.75rem' }}>{module.intro.disciplineUitklap.afsluiter}</p>
                           </div>
                         )}
                       </div>
@@ -488,9 +489,9 @@ function Module() {
                   {/* Uitklapper "Waar komt het geld vandaan" */}
                   {module.intro.kostenSectie.waarVandaanUitklap && (
                     <div style={{ background: '#EFEDFC', borderRadius: '10px', border: '1px solid #d4cff2', overflow: 'hidden', marginTop: '1rem', marginBottom: '1rem' }}>
-                      <div onClick={() => setWaarVandaanOpen(!waarVandaanOpen)} style={{ padding: '0.85rem 1.1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                      <div {...uitklapProps(waarVandaanOpen, () => setWaarVandaanOpen(!waarVandaanOpen))} style={{ padding: '0.85rem 1.1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                         <div style={{ flex: 1, fontSize: '0.92rem', color: '#3D3280', fontWeight: '600' }}>{module.intro.kostenSectie.waarVandaanUitklap.titel}</div>
-                        <span style={{ color: '#6B5ECC', fontSize: '1.2rem', fontWeight: '700' }}>{waarVandaanOpen ? '−' : '+'}</span>
+                        <span aria-hidden="true" style={{ color: '#5A4DBF', fontSize: '1.2rem', fontWeight: '700' }}>{waarVandaanOpen ? '−' : '+'}</span>
                       </div>
                       {waarVandaanOpen && (
                         <div style={{ padding: '0 1.1rem 1.1rem', borderTop: '1px solid rgba(107,94,204,0.2)' }}>
@@ -561,12 +562,12 @@ function Module() {
                             overflow: 'hidden',
                             border: groep.titel.toLowerCase().startsWith('handig') ? `1.5px solid ${groen}40` : '1px solid transparent'
                           }}>
-                            <div onClick={() => toggleBron(gi)} style={{ padding: '0.85rem 1.1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                            <div {...uitklapProps(!!bronGroepOpen[gi], () => toggleBron(gi))} style={{ padding: '0.85rem 1.1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                               <div style={{ flex: 1, fontSize: '0.9rem', color: groenDark, fontWeight: groep.titel.toLowerCase().startsWith('handig') ? '700' : '600' }}>
                                 {groep.titel.toLowerCase().startsWith('handig') && '⭐ '}{groep.titel}
                               </div>
-                              <span style={{ fontSize: '0.75rem', color: '#888' }}>{groep.items.length} bronnen</span>
-                              <span style={{ color: groenDark, fontSize: '1.2rem', fontWeight: '700' }}>{bronGroepOpen[gi] ? '−' : '+'}</span>
+                              <span style={{ fontSize: '0.75rem', color: '#6b6b6b' }}>{groep.items.length} bronnen</span>
+                              <span aria-hidden="true" style={{ color: groenDark, fontSize: '1.2rem', fontWeight: '700' }}>{bronGroepOpen[gi] ? '−' : '+'}</span>
                             </div>
                             {bronGroepOpen[gi] && (
                               <div style={{ padding: '0 0.6rem 0.6rem', borderTop: '1px solid #eee' }}>
@@ -672,7 +673,7 @@ function Module() {
             <div>
               {/* Eigen "oranje" banner bovenaan */}
               <div style={{
-                background: `linear-gradient(135deg, ${actieKleur} 0%, ${actieKleurDark} 100%)`,
+                background: `linear-gradient(135deg, #B35500 0%, ${actieKleurDark} 100%)`,
                 borderRadius: '14px',
                 padding: isMobiel ? '1.5rem 1.25rem' : '2rem',
                 color: 'white',
@@ -747,7 +748,7 @@ function Module() {
 
               <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
                 <button onClick={vorigeStap} style={{ padding: '0.9rem 1.5rem', background: 'white', color: '#333', border: '1.5px solid #ddd', borderRadius: '8px', fontSize: '0.95rem', fontWeight: '600', cursor: 'pointer', flex: isMobiel ? 1 : 'none' }}>← Terug</button>
-                <button onClick={handleAfgerond} disabled={!actieIngevuld || opgeslagen} style={{ padding: '0.9rem 2rem', background: actieIngevuld && !opgeslagen ? actieKleur : '#bbb', color: 'white', border: 'none', borderRadius: '8px', fontSize: '0.95rem', fontWeight: '700', cursor: actieIngevuld && !opgeslagen ? 'pointer' : 'default', flex: isMobiel ? 2 : 'none' }}>
+                <button onClick={handleAfgerond} disabled={!actieIngevuld || opgeslagen} style={{ padding: '0.9rem 2rem', background: actieIngevuld && !opgeslagen ? actieKleurDark : '#bbb', color: 'white', border: 'none', borderRadius: '8px', fontSize: '0.95rem', fontWeight: '700', cursor: actieIngevuld && !opgeslagen ? 'pointer' : 'default', flex: isMobiel ? 2 : 'none' }}>
                   {opgeslagen ? '✓ Opgeslagen! Terug naar dashboard...' : 'Module afronden ✓'}
                 </button>
               </div>

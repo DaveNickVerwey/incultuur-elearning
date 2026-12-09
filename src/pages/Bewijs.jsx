@@ -7,7 +7,7 @@ import Sidebar from '../components/Sidebar'
 import logo from '../assets/logo.jpeg'
 import { modulesData } from '../modulesData'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 function Bewijs() {
@@ -82,7 +82,7 @@ function Bewijs() {
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '2rem' }}>
             <img src={logo} alt="InCultuur" style={{ height: isMobiel ? '36px' : '52px', objectFit: 'contain' }} />
             <div style={{ textAlign: 'right' }}>
-              <p style={{ margin: 0, fontSize: '0.78rem', color: '#888' }}>Datum van afronding</p>
+              <p style={{ margin: 0, fontSize: '0.78rem', color: '#6b6b6b' }}>Datum van afronding</p>
               <p style={{ margin: 0, fontWeight: '600', color: groenDark, fontSize: '0.9rem' }}>{datum}</p>
             </div>
           </div>
@@ -146,7 +146,7 @@ function Bewijs() {
                   )}
 
                   {mod?.actie && (
-                    <div style={{ marginLeft: '2rem', background: '#EFEDFC', borderRadius: '6px', padding: '0.6rem 0.875rem', borderLeft: '3px solid #6B5ECC' }}>
+                    <div style={{ marginLeft: '2rem', background: '#EFEDFC', borderRadius: '6px', padding: '0.6rem 0.875rem', borderLeft: '3px solid #5A4DBF' }}>
                       <p style={{ margin: '0 0 0.2rem', fontSize: '0.75rem', fontWeight: '600', color: '#3D3280' }}>Actie-opdracht</p>
                       <p style={{ margin: 0, fontSize: '0.82rem', color: '#444', lineHeight: '1.55', fontStyle: 'italic' }}>
                         "{module.actieOpdracht.prefix} {mod.actie}"
@@ -165,8 +165,8 @@ function Bewijs() {
               <p style={{ margin: 0, fontSize: '0.78rem', color: '#666' }}>contact@incultuur.nl</p>
             </div>
             <div style={{ textAlign: 'right' }}>
-              <p style={{ margin: 0, fontSize: '0.72rem', color: '#888' }}>Digitaal bewijs van deelname</p>
-              <p style={{ margin: 0, fontSize: '0.72rem', color: '#888' }}>{user?.email}</p>
+              <p style={{ margin: 0, fontSize: '0.72rem', color: '#6b6b6b' }}>Digitaal bewijs van deelname</p>
+              <p style={{ margin: 0, fontSize: '0.72rem', color: '#6b6b6b' }}>{user?.email}</p>
             </div>
           </div>
         </div>

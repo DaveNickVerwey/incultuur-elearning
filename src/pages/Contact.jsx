@@ -3,7 +3,7 @@ import Sidebar from '../components/Sidebar'
 import logoCommunity from '../assets/InCultuur-community.webp'
 import logoDenHaag from '../assets/logo-denhaag.webp'
 
-const groen = '#00A99D'
+const groen = '#00796F'
 const groenDark = '#1A3080'
 
 function Contact() {
