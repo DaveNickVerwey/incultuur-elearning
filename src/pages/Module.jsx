@@ -54,6 +54,9 @@ const kaderCss = `
 }
 /* TIP: warm/geel */
 .kader-tip { background: #FDF0DC; border-color: #f0d090; }
+.kader-foto { margin: 0.25rem 0 0.9rem; border-radius: 8px; overflow: hidden; }
+.kader-foto img { width: 100%; height: auto; display: block; }
+.kader-foto figcaption { font-size: 0.72rem; font-style: italic; color: #333; padding-top: 0.35rem; }
 .kader-tip .kader-label { color: #7A4A05; }
 .kader-tip p { color: #4a3208; }
 /* VOORBEELD: teal/groen */
@@ -252,10 +255,14 @@ function Module() {
     if (!foto) return null
     return (
       <figure style={{ margin: '0 0 1.75rem', borderRadius: '14px', overflow: 'hidden', boxShadow: '0 2px 12px rgba(0,0,0,0.08)' }}>
-        <img src={foto.src} alt={foto.alt} style={{ width: '100%', height: isMobiel ? '220px' : '320px', objectFit: 'cover', display: 'block' }} />
+        {/* passend: hele afbeelding tonen (niet bijsnijden), bijv. voor beeld met eigen vormgeving */}
+        <img src={foto.src} alt={foto.alt} style={{ width: '100%', height: isMobiel ? '220px' : '320px', objectFit: foto.passend ? 'contain' : 'cover', background: foto.passend ? 'white' : undefined, padding: foto.passend ? '0.75rem 0' : undefined, display: 'block' }} />
         {foto.bijschrift && (
           <figcaption style={{ padding: '0.5rem 0.9rem', background: '#f6f6f4', fontSize: '0.72rem', color: '#666', lineHeight: '1.5', fontStyle: 'italic' }}>
-            {foto.bijschrift}
+            {metEngels(foto.bijschrift)}
+            {foto.bronLink && (
+              <> <a href={foto.bronLink.url} target="_blank" rel="noreferrer" style={{ color: '#1A3080' }}>{metEngels(foto.bronLink.tekst)}</a></>
+            )}
           </figcaption>
         )}
       </figure>
@@ -434,6 +441,20 @@ function Module() {
                           <figcaption style={{ padding: '0.6rem 1rem', background: 'rgba(0,0,0,0.35)', fontSize: '0.75rem', color: 'rgba(255,255,255,0.8)', lineHeight: '1.5', fontStyle: 'italic' }}>
                             Christine Sun Kim bespreekt haar werk in het MIT List Visual Arts Center. Foto: Steven Davy / The World.
                           </figcaption>
+                        </figure>
+                      )}
+                      {module.intro.voorbeeld.foto && (
+                        <figure style={{ margin: 0 }}>
+                          <img
+                            src={module.intro.voorbeeld.foto.src}
+                            alt={module.intro.voorbeeld.foto.alt}
+                            style={{ width: '100%', height: 'auto', display: 'block' }}
+                          />
+                          {module.intro.voorbeeld.foto.bijschrift && (
+                            <figcaption style={{ padding: '0.6rem 1rem', background: 'rgba(0,0,0,0.35)', fontSize: '0.75rem', color: 'rgba(255,255,255,0.8)', lineHeight: '1.5', fontStyle: 'italic' }}>
+                              {metEngels(module.intro.voorbeeld.foto.bijschrift)}
+                            </figcaption>
+                          )}
                         </figure>
                       )}
                       <div style={{ padding: isMobiel ? '1.5rem' : '2rem' }}>

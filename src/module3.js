@@ -2,6 +2,11 @@
 // Content: InCultuur Boost - versie 8, 1 oktober 2026
 // Doelgroep: HR-adviseurs, leidinggevenden, coördinatoren, directie- en bestuursleden
 
+import module3Graeae from './assets/module3/module3-graeae.webp'
+import module3Superkracht from './assets/module3/module3-superkracht.webp'
+import module3DisabledAndHere from './assets/module3/module3-disabledandhere.webp'
+import module3Rijksmuseum from './assets/module3/module3-rijksmuseum.webp'
+
 export const module3 = {
   nr: 3,
   titel: 'Makers van samenwerking',
@@ -20,7 +25,18 @@ export const module3 = {
     },
     tijdsindicatie: 'Ongeveer 20 tot 25 minuten. Zo\'n 13 tot 15 minuten lezen, de rest is voor je reflectie en je actie. Dat is een richtlijn, geen norm: neem gerust meer tijd en stop gerust tussendoor. Je kunt later verder waar je gebleven was.',
 
-    subStapFotos: [null, null, null, null],
+    subStapFotos: [
+      {
+        src: module3DisabledAndHere,
+        passend: true,
+        alt: 'Drie zwarte, gehandicapte mensen poseren voor een regenboogvlag. Iemand met roze krullen en een zonnebril staat achter een persoon in een elektrische rolstoel, rechts zit iemand met een bril op een witte klapstoel. De foto staat in een grafische zwart-gele vijfhoek.',
+        bijschrift: 'Foto:',
+        bronLink: { tekst: 'Disabled And Here', url: 'https://affecttheverb.com/disabledandhere/' },
+      },
+      null,
+      null,
+      null,
+    ],
 
     secties: [
       {
@@ -74,7 +90,7 @@ export const module3 = {
 
 <p>Het begint vaak met een eenvoudige vraag bij de kennismaking: <em>hoe werk jij het prettigst?</em> Aan een nieuwe collega net zo goed als aan de freelancer voor drie weken, de vrijwilliger of het nieuwe bestuurslid. Wordt die vraag gewoon, dan komt hij vanzelf vaker terug: in de persoonlijke gesprekken die je al voert, en af en toe in het teamoverleg, als het gaat over hoe jullie samenwerken. Vertelt iemand je over een beperking of chronische ziekte, dan is luisteren het belangrijkste wat je kunt doen. Zonder aannames over wat iemand wel of niet kan, en met ruimte om samen uit te zoeken wat helpt. Als iemand niets deelt, is dat een keuze die net zoveel respect verdient als delen of vragen.</p>
 
-<div class="kader kader-tip"><div class="kader-label">Tip</div><p><strong>Superkracht</strong> verrijkt teams van festivals, evenementen, poppodia en theaters met jongvolwassenen met een licht verstandelijke beperking. Zij werken gelijkwaardig samen met de andere medewerkers en vrijwilligers. Verschillende Haagse festivals en podia werken al met Superkracht. Jij ook?</p></div>
+<div class="kader kader-tip"><div class="kader-label">Tip</div><figure class="kader-foto"><img src="${module3Superkracht}" alt="Twee lachende teamleden achter de bar van een podium. Een man met bril tapt een biertje, een jonge vrouw slaat lachend een arm om hem heen. Op de achtergrond staat een collega bij de rekken met glazen." /><figcaption>Teamleden van Superkracht aan het werk. © Superkracht</figcaption></figure><p><strong>Superkracht</strong> verrijkt teams van festivals, evenementen, poppodia en theaters met jongvolwassenen met een licht verstandelijke beperking. Zij werken gelijkwaardig samen met de andere medewerkers en vrijwilligers. Verschillende Haagse festivals en podia werken al met Superkracht. Jij ook?</p></div>
 
 <p>Heb je nieuw talent aan je weten te verbinden, dan wil je natuurlijk dat diegene blijft. Dat hangt onder andere af van de gewoontes in je team, en van jou als leidinggevende. Hoe inclusief je zelf overkomt, is lastig in te schatten: uit onderzoek blijkt dat maar zo'n 30 procent van de mensen dat goed kan. Inclusieve leiders vragen daarom actief om feedback, ook als dat ongemakkelijk is. Een goede vraag is: <em>wat maakt het hier makkelijk of juist lastig om te zeggen wat je nodig hebt?</em> Het antwoord zegt iets over jou, en vaak ook over de ongeschreven regels in je team. Wat is bij jullie "normaal"? Altijd bereikbaar zijn, snel schakelen, wijzigingen op het laatste moment? Door die regels hardop te bespreken, merk je snel voor wie ze goed werken en voor wie niet. En dat veel ervan ook anders kan.</p>
 
@@ -84,7 +100,7 @@ export const module3 = {
           titel: 'Ik werk aan personeelsbeleid, of zit in de directie of het bestuur',
           tekst: `<p>"Niet iedereen moet alles doen, maar iedereen moet wel iets doen." Zo staat het in de Code Diversiteit & Inclusie. Tegelijk noemt de Code de intrinsieke motivatie en het commitment van de leiding een randvoorwaarde.</p>
 
-<div class="kader kader-voorbeeld"><div class="kader-label">Voorbeeld</div><p>Bij het <strong>Rijksmuseum</strong> groeide toegankelijkheid uit van project tot strategie. In 2017 kreeg het museum een manager toegankelijkheid, bij de afdeling Publiek & Educatie. Al snel bleek er meer nodig, van aanpassingen aan het gebouw tot bewustwording onder medewerkers. Sinds 2023 valt toegankelijkheid onder de directie, en komt er elk kwartaal een werkgroep met collega's uit verschillende afdelingen bij elkaar. De manager toegankelijkheid zegt in een artikel van de Code Diversiteit & Inclusie: <em>"Toegankelijkheid wordt niet door één persoon gerealiseerd, maar door een hele organisatie."</em></p></div>
+<div class="kader kader-voorbeeld"><div class="kader-label">Voorbeeld</div><figure class="kader-foto"><img src="${module3Rijksmuseum}" alt="In een zaal van het Rijksmuseum, tussen middeleeuwse beelden en een groot schilderij, zit een jonge vrouw in een roze rolstoel met gekleurde stippen op de wielen. Ze lacht naar een medewerker met een Rijksmuseum-badge, die tegenover haar op de grond zit en ook lacht. Op de voorgrond ligt een zwarte hulphond met een paars hesje." /><figcaption>Foto: Rijksmuseum</figcaption></figure><p>Bij het <strong>Rijksmuseum</strong> groeide toegankelijkheid uit van project tot strategie. In 2017 kreeg het museum een manager toegankelijkheid, bij de afdeling Publiek & Educatie. Al snel bleek er meer nodig, van aanpassingen aan het gebouw tot bewustwording onder medewerkers. Sinds 2023 valt toegankelijkheid onder de directie, en komt er elk kwartaal een werkgroep met collega's uit verschillende afdelingen bij elkaar. De manager toegankelijkheid zegt in een artikel van de Code Diversiteit & Inclusie: <em>"Toegankelijkheid wordt niet door één persoon gerealiseerd, maar door een hele organisatie."</em></p></div>
 
 <p>Als directie of bestuur geef je richting. Dat betekent: zelf uitdragen dat inclusie ertoe doet, er tijd en geld voor vrijmaken en concrete doelen stellen, zodat het niet afhangt van een enkele collega. Een goed begin is weten hoe inclusief de organisatie nu al is, bijvoorbeeld met de <strong>Werkvloerscan</strong> van de Code Diversiteit & Inclusie. De Governance Code Cultuur, de code voor goed bestuur en toezicht in de sector, vraagt raden van toezicht om te zorgen voor diversiteit in hun eigen samenstelling. Zitten er ook mensen met een beperking aan tafel?</p>
 
@@ -98,6 +114,11 @@ export const module3 = {
 
     voorbeeld: {
       titel: 'Een voorbeeld dat de norm verlegt: Ramps on the Moon',
+      foto: {
+        src: module3Graeae,
+        alt: 'Jonge spelers van Graeae Young Company op een podium in paars licht, in zwarte T-shirts. In het midden zit een jonge vrouw in een elektrische rolstoel met gespreide armen, om haar heen dansen en zingen de anderen, onder wie nog twee spelers in een rolstoel. Achter hen hangt een spandoek met de titel The Festival of Rights, tussen kleurrijke decorborden met woorden als school, joy, library, park en family.',
+        bijschrift: 'Graeae Young Company in The Festival of Rights. © Graeae Theatre Company',
+      },
       quote: 'Wat heb je nodig om je beste werk te maken?',
       alineas: [
         'Het begon met één voorstelling. Het New Wolsey Theatre in Ipswich maakte samen met Graeae, een Brits gezelschap dat dove en neurodivergente makers en makers met een beperking centraal zet, een productie die langs Engelse theaters reisde. Zes theaters besloten om samen verder te gaan, met Graeae als partner. Ze maakten elk jaar een grote gezamenlijke voorstelling met een gemengde cast: dove en horende spelers, met en zonder beperking. Maar mooie voorstellingen waren niet genoeg. De hele organisatie moest veranderen, ook achter de schermen en op kantoor. Ze noemden het Ramps on the Moon.',

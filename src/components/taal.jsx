@@ -4,7 +4,7 @@ const TERMEN = [
   'aesthetics of access', 'creative access', 'agents for change', 'agent for change',
   'relaxed performances', 'relaxed performance', 'relaxed venue', 'uptight performance',
   'access riders', 'access rider', 'deaf performers', 'deaf performer', 'deaf gain',
-  'skills-based', 'open mind',
+  'skills-based', 'open mind', 'the festival of rights', 'young company', 'disabled and here',
 ]
 const patroon = new RegExp(`(${TERMEN.map((t) => t.replace(/[-]/g, '\\-')).join('|')})`, 'gi')
 
