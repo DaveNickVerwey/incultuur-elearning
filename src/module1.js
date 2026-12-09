@@ -39,7 +39,7 @@ export const module1 = {
       {
         titel: 'Hoe je het maakt: twee routes',
         alineas: [
-          'Er zijn twee routes. Je kunt <strong>cultuur toegankelijk maken</strong>: een bestaand werk achteraf beter bereikbaar maken, bijvoorbeeld met boventiteling of audiodescriptie. Of je maakt <strong>inclusieve cultuur</strong>: je neemt toegankelijkheid mee vanaf het eerste idee. Dan wordt het creatief materiaal. Geen bijzaak achteraf, maar deel van de vorm en de kracht van het werk. Dat heet <em>creative access</em>, en juist daar ontstaat artistieke ruimte. Het Britse Graeae Theatre noemt het de <em>aesthetics of access</em>: toegankelijkheid als onderdeel van de regie, het beeld en de vorm.',
+          'Er zijn twee routes. Je kunt <strong>cultuur toegankelijk maken</strong>: een bestaand werk achteraf beter bereikbaar maken, bijvoorbeeld met boventiteling of audiodescriptie. Of je maakt <strong>inclusieve cultuur</strong>: je neemt toegankelijkheid mee vanaf het eerste idee. Dan wordt het creatief materiaal. Geen bijzaak achteraf, maar deel van de vorm en de kracht van het werk. Dat heet <em lang="en">creative access</em>, en juist daar ontstaat artistieke ruimte. Het Britse Graeae Theatre noemt het de <em lang="en">aesthetics of access</em>: toegankelijkheid als onderdeel van de regie, het beeld en de vorm.',
           'De bekendste valkuil is toegankelijkheid als los kaartje. Eén aangepaste voorstelling per seizoen, apart aangekondigd, buiten het gewone programma. Beter dan niets, maar het houdt de scheiding in stand. Vanaf het begin meenemen betekent dat mensen gewoon een kaartje kopen voor de voorstelling van hun keuze.',
         ],
       },
@@ -76,9 +76,9 @@ export const module1 = {
     voorbeeld: {
       titel: 'Een voorbeeld dat de norm verlegt: Christine Sun Kim',
       alineas: [
-        'Christine Sun Kim (1980) is een dove kunstenaar uit Californië, die in Berlijn woont en werkt. Ze groeide op met American Sign Language als eerste taal en maakt van geluid, ondertiteling en gebarentaal haar artistieke materiaal. Ze plaatst ondertitels op billboards en rond gebouwen, zo groot dat niemand eromheen kan. In haar serie <em>Close Readings</em> liet ze dove makers filmscènes opnieuw beschrijven, en draaide zo de verhouding tussen horend en doof publiek om. Het Whitney gaf haar in 2025 een groot solo-overzicht.',
+        'Christine Sun Kim (1980) is een dove kunstenaar uit Californië, die in Berlijn woont en werkt. Ze groeide op met American Sign Language als eerste taal en maakt van geluid, ondertiteling en gebarentaal haar artistieke materiaal. Ze plaatst ondertitels op billboards en rond gebouwen, zo groot dat niemand eromheen kan. In haar serie <em lang="en">Close Readings</em> liet ze dove makers filmscènes opnieuw beschrijven, en draaide zo de verhouding tussen horend en doof publiek om. Het Whitney gaf haar in 2025 een groot solo-overzicht.',
         'In 2020 vertolkte ze het Amerikaanse volkslied in gebarentaal op de Super Bowl. De uitzending schakelde telkens weg, waardoor een groot deel van het publiek het miste. Ze schreef er daarna een opiniestuk over in de New York Times. Precies dat is toegankelijkheid als bijzaak: wel geregeld, niet meegenomen in de vorm.',
-        'De kern van haar werk: doof zijn is geen tekort, maar een eigen verhouding tot geluid en taal. Dat idee heet <em>Deaf gain</em>, een begrip van de onderzoekers Bauman en Murray. Behandel je een ander perspectief als bron in plaats van als probleem, dan ontstaat er werk dat er anders nooit was geweest.',
+        'De kern van haar werk: doof zijn is geen tekort, maar een eigen verhouding tot geluid en taal. Dat idee heet <em lang="en">Deaf gain</em>, een begrip van de onderzoekers Bauman en Murray. Behandel je een ander perspectief als bron in plaats van als probleem, dan ontstaat er werk dat er anders nooit was geweest.',
       ],
     },
 

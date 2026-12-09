@@ -11,6 +11,7 @@ import module3Foto from '../assets/module3.jpg'
 import module4Foto from '../assets/module4.jpg'
 import christineSunKim from '../assets/christine-sun-kim.webp'
 import { uitklapProps } from '../components/uitklap'
+import { metEngels } from '../components/taal'
 
 const groen = '#00796F'
 const groenDark = '#1A3080'
@@ -407,7 +408,7 @@ function Module() {
                     {module.intro.disciplineUitklap.items.map((item, i) => (
                       <div key={i} style={{ background: '#EFEDFC', borderRadius: '10px', border: '1px solid #d4cff2', overflow: 'hidden' }}>
                         <div {...uitklapProps(!!disciplineOpen[i], () => toggleDiscipline(i))} style={{ padding: '0.85rem 1.1rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                          <div style={{ flex: 1, fontSize: '0.92rem', color: '#3D3280', fontWeight: '600' }}>{item.titel}</div>
+                          <div style={{ flex: 1, fontSize: '0.92rem', color: '#3D3280', fontWeight: '600' }}>{metEngels(item.titel)}</div>
                           <span aria-hidden="true" style={{ color: '#5A4DBF', fontSize: '1.2rem', fontWeight: '700' }}>{disciplineOpen[i] ? '−' : '+'}</span>
                         </div>
                         {disciplineOpen[i] && (
@@ -453,7 +454,7 @@ function Module() {
                             fontWeight: '500',
                             lineHeight: '1.4'
                           }}>
-                            "{module.intro.voorbeeld.quote}"
+                            "{metEngels(module.intro.voorbeeld.quote)}"
                           </blockquote>
                         )}
 
@@ -577,8 +578,8 @@ function Module() {
                                       style={{ color: groenDark, textDecoration: 'none', padding: '0.55rem 0.75rem', borderRadius: '6px', background: 'white', display: 'block' }}
                                       onMouseEnter={(e) => e.currentTarget.style.background = '#f0fafa'}
                                       onMouseLeave={(e) => e.currentTarget.style.background = 'white'}>
-                                      <div style={{ fontSize: '0.87rem', fontWeight: '600', marginBottom: '2px' }}>{item.titel}</div>
-                                      <div style={{ fontSize: '0.76rem', color: '#666' }}>{item.bron} ↗</div>
+                                      <div style={{ fontSize: '0.87rem', fontWeight: '600', marginBottom: '2px' }}>{metEngels(item.titel)}</div>
+                                      <div style={{ fontSize: '0.76rem', color: '#666' }}>{metEngels(item.bron)} ↗</div>
                                     </a>
                                   ))}
                                 </div>
@@ -627,7 +628,7 @@ function Module() {
                   <h3 style={{ margin: 0, color: '#1a1a1a', fontSize: isMobiel ? '1.1rem' : '1.2rem', lineHeight: '1.4', fontWeight: '700' }}>{huidigeReflectieVraag.vraag}</h3>
                 </div>
                 {huidigeReflectieVraag.toelichting && (
-                  <p style={{ margin: '0 0 1rem', color: '#555', fontSize: '0.88rem', lineHeight: '1.65', paddingLeft: '2px' }}>{huidigeReflectieVraag.toelichting}</p>
+                  <p style={{ margin: '0 0 1rem', color: '#555', fontSize: '0.88rem', lineHeight: '1.65', paddingLeft: '2px' }}>{metEngels(huidigeReflectieVraag.toelichting)}</p>
                 )}
                 <textarea
                   value={reflecties[huidigeReflectieVraag.id] || ''}

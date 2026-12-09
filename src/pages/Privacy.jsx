@@ -1,11 +1,17 @@
 import { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
+import { useAuthState } from 'react-firebase-hooks/auth'
+import { auth } from '../firebase'
 import Sidebar from '../components/Sidebar'
 
 const groen = '#00796F'
 const groenDark = '#1A3080'
 
 function Privacy() {
+  const [user, loading] = useAuthState(auth)
   const [isMobiel, setIsMobiel] = useState(window.innerWidth < 768)
+  // Openbaar: ook leesbaar zonder account. Ingelogd zie je de zijbalk, anders een link terug naar inloggen.
+  const metSidebar = !loading && !!user
 
   useEffect(() => {
     const check = () => setIsMobiel(window.innerWidth < 768)
@@ -15,9 +21,14 @@ function Privacy() {
 
   return (
     <div style={{ display: 'flex', minHeight: '100vh', fontFamily: 'system-ui, sans-serif', background: '#f4f2ee' }}>
-      <Sidebar actief="privacy" />
+      {metSidebar && <Sidebar actief="privacy" />}
 
-      <main style={{ marginLeft: isMobiel ? 0 : '220px', padding: isMobiel ? '4rem 1.25rem 2rem' : '2.5rem', flex: 1, maxWidth: isMobiel ? '100%' : '640px' }}>
+      <main style={{ marginLeft: isMobiel || !metSidebar ? 0 : '220px', padding: isMobiel ? (metSidebar ? '4rem 1.25rem 2rem' : '2rem 1.25rem') : '2.5rem', flex: 1, maxWidth: isMobiel ? '100%' : (metSidebar ? '640px' : '720px'), margin: metSidebar ? undefined : '0 auto' }}>
+        {!loading && !user && (
+          <p style={{ margin: '0 0 1.5rem' }}>
+            <Link to="/login" style={{ color: groenDark, fontWeight: '600', fontSize: '0.92rem' }}>← Terug naar inloggen</Link>
+          </p>
+        )}
         <h1 style={{ color: '#1a1a1a', marginBottom: '0.4rem', fontSize: isMobiel ? '1.4rem' : '1.75rem' }}>Privacy & gegevens</h1>
         <p style={{ color: '#666', marginBottom: '2rem', fontSize: '0.95rem' }}>Hoe gaan we om met jouw gegevens?</p>
 

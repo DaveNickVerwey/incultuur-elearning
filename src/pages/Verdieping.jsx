@@ -5,6 +5,7 @@ import { doc, getDoc } from 'firebase/firestore'
 import { useNavigate } from 'react-router-dom'
 import Sidebar from '../components/Sidebar'
 import { uitklapProps } from '../components/uitklap'
+import { metEngels } from '../components/taal'
 
 const groen = '#00796F'
 const groenDark = '#1A3080'
@@ -159,14 +160,14 @@ function Verdieping() {
               {uitgeklapt[b.nr] && (
                 <div style={{ padding: '0 1.25rem 1.25rem', borderTop: '1px solid #f0f0f0' }}>
                   {b.tekst.split('\n\n').map((alinea, i) => (
-                    <p key={i} style={{ color: '#333', lineHeight: '1.75', fontSize: '0.92rem', margin: '1rem 0' }}>{alinea}</p>
+                    <p key={i} style={{ color: '#333', lineHeight: '1.75', fontSize: '0.92rem', margin: '1rem 0' }}>{metEngels(alinea)}</p>
                   ))}
                   <div style={{ background: '#f0fafa', borderRadius: '8px', padding: '0.875rem 1rem', marginTop: '1rem' }}>
                     <p style={{ margin: '0 0 0.5rem', fontSize: '0.85rem', color: groenDark }}>
-                      <strong>In cultuur:</strong> {b.inCultuur}
+                      <strong>In cultuur:</strong> {metEngels(b.inCultuur)}
                     </p>
                     <p style={{ margin: 0, fontSize: '0.85rem', color: groenDark }}>
-                      <strong style={{ color: groen }}>Wat helpt:</strong> {b.watHelpt}
+                      <strong style={{ color: groen }}>Wat helpt:</strong> {metEngels(b.watHelpt)}
                     </p>
                   </div>
                 </div>
@@ -184,8 +185,8 @@ function Verdieping() {
                 style={{ color: groenDark, textDecoration: 'none', padding: '0.6rem 0.75rem', borderRadius: '8px', background: '#f0fafa', display: 'block', transition: 'background 0.15s' }}
                 onMouseEnter={(e) => e.currentTarget.style.background = '#E0F5F4'}
                 onMouseLeave={(e) => e.currentTarget.style.background = '#f0fafa'}>
-                <div style={{ fontSize: '0.88rem', fontWeight: '600', marginBottom: '2px' }}>{b.titel}</div>
-                <div style={{ fontSize: '0.78rem', color: '#666' }}>{b.bron} ↗</div>
+                <div style={{ fontSize: '0.88rem', fontWeight: '600', marginBottom: '2px' }}>{metEngels(b.titel)}</div>
+                <div style={{ fontSize: '0.78rem', color: '#666' }}>{metEngels(b.bron)} ↗</div>
               </a>
             ))}
           </div>

@@ -20,4 +20,5 @@ export const fakeProfiel = {
   actie_1: 'een prikkelwijzer maken',
 }
 
-export const isLoggedOut = () => typeof window !== 'undefined' && window.location.pathname.startsWith('/login')
+// Uitgelogd op /login, of op elke pagina met ?uitgelogd in de URL
+export const isLoggedOut = () => typeof window !== 'undefined' && (window.location.pathname.startsWith('/login') || window.location.search.includes('uitgelogd'))

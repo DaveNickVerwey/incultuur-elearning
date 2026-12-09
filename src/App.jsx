@@ -60,7 +60,7 @@ function App() {
       <Route path="/tipstools" element={<ProtectedRoute><TipsEnTools /></ProtectedRoute>} />
       <Route path="/verdieping" element={<ProtectedRoute><Verdieping /></ProtectedRoute>} />
       <Route path="/faq" element={<ProtectedRoute><Faq /></ProtectedRoute>} />
-      <Route path="/privacy" element={<ProtectedRoute><Privacy /></ProtectedRoute>} />
+      <Route path="/privacy" element={<Privacy />} />
       <Route path="*" element={<Navigate to="/login" />} />
     </Routes>
   )
