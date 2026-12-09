@@ -2,6 +2,12 @@
 // Content: InCultuur Boost - versie 26, 20 oktober 2026
 // Doelgroep: productie, techniek, beheer, facilitair, bhv
 
+import batterseaRustruimte from './assets/module4/module4-battersea-rustruimte.webp'
+import batterseaHellingbaan from './assets/module4/module4-battersea-hellingbaan.webp'
+import parkvillaZaal from './assets/module4/module4-parkvilla.webp'
+import verzetsmuseumPlattegrond from './assets/module4/module4-verzetsmuseum.webp'
+import mindTheDifference from './assets/module4/module4-mindthedifference.webp'
+
 export const module4 = {
   nr: 4,
   titel: 'Makers van mogelijkheden',
@@ -53,7 +59,7 @@ export const module4 = {
       items: [
         {
           titel: 'Ik plan of produceer',
-          tekst: `<p>Wanneer heb jij het met je collega's over toegankelijkheid? Bij de eerste plannen, tijdens de opbouw, of als iemand er op de dag zelf om vraagt? Elk moment biedt eigen kansen. Neem je het mee bij de start, dan heb je de meeste keuze en voorkom je onnodige kosten achteraf. Tegelijk kun je niet alles van tevoren bedenken, dus houd ruimte om ter plekke te improviseren. Een extra overleg is daarvoor vaak niet nodig: toegankelijkheid kan een vast punt zijn in de voorbereidingen, op de begroting en tijdens de evaluatie.</p>
+          tekst: `<figure class="kader-foto"><img src="${mindTheDifference}" alt="Een evenementenruimte klaar voor de bijeenkomst Mind the Difference. Op een laag podium staan twee barkrukken en een spreekgestoelte van gestapelde kratten. Op de muur erachter wordt de welkomstdia geprojecteerd, met daarboven de live tekst van de spreker om mee te lezen. In de zaal staan statafels, gewone stoelen en krukken door elkaar, en roze en paars licht schijnt tegen de pilaren." /><figcaption>Klaar voor de bezoekers bij <span lang="en">Mind the Difference</span>: meelezen met de spreker op het scherm, en stoelen, krukken en statafels door elkaar.</figcaption></figure><p>Wanneer heb jij het met je collega's over toegankelijkheid? Bij de eerste plannen, tijdens de opbouw, of als iemand er op de dag zelf om vraagt? Elk moment biedt eigen kansen. Neem je het mee bij de start, dan heb je de meeste keuze en voorkom je onnodige kosten achteraf. Tegelijk kun je niet alles van tevoren bedenken, dus houd ruimte om ter plekke te improviseren. Een extra overleg is daarvoor vaak niet nodig: toegankelijkheid kan een vast punt zijn in de voorbereidingen, op de begroting en tijdens de evaluatie.</p>
 
 <div class="kader kader-tip"><div class="kader-label">Tip</div><p>Laat ervaringsdeskundigen meedenken over je plannen en je productie testen. Testen kan het best na de opbouw en voordat de deuren opengaan, dan is er nog tijd om dingen aan te passen. In Den Haag kan dat kosteloos via Voorall. Neem ruim van tevoren contact op.</p></div>
 
@@ -85,7 +91,7 @@ export const module4 = {
 
 <p>Wie licht en geluid ontwerpt of bedient, weet waar de felle en harde momenten zitten. Veel mensen vinden het fijn om dat vooraf te weten, zeker als er knallen, flitsen, een stroboscoop of laser in zit. En voor sommige mensen, bijvoorbeeld met epilepsie, is het meer dan fijn om te weten. Geef die momenten door aan je collega's van marketing en kaartverkoop. Sommige theaters maken er een prikkelwijzer van: een kort overzicht dat bezoekers vooraf kunnen lezen. Vertel het ook als er niets knalt of flitst.</p>
 
-<div class="kader kader-voorbeeld"><div class="kader-label">Voorbeeld</div><p>Bij Parkvilla in Alphen aan den Rijn kwam het idee voor prikkelarme films van een vrijwillige filmoperateur. Na een beroerte hield hij het zelf vaak niet vol tot de pauze. Sinds 2026 vertoont Parkvilla zulke films. Het zaallicht gaat niet helemaal uit, het volume is lager en er zijn geen trailers. De zaal zit hooguit voor twee derde vol, in de foyer speelt geen muziek, en je mag tussendoor even naar buiten.</p></div>
+<div class="kader kader-voorbeeld"><div class="kader-label">Voorbeeld</div><figure class="kader-foto"><img src="${parkvillaZaal}" alt="De lege theaterzaal van Parkvilla, gezien vanaf het podium: oplopende rijen rode stoelen met een trap in het midden en een houten dakconstructie. Links op het podium staat een vleugel, rechts een microfoon op een standaard." /><figcaption>De theaterzaal van Parkvilla in Alphen aan den Rijn. Foto: Parkvilla, via Rodi</figcaption></figure><p>Bij Parkvilla in Alphen aan den Rijn kwam het idee voor prikkelarme films van een vrijwillige filmoperateur. Na een beroerte hield hij het zelf vaak niet vol tot de pauze. Sinds 2026 vertoont Parkvilla zulke films. Het zaallicht gaat niet helemaal uit, het volume is lager en er zijn geen trailers. De zaal zit hooguit voor twee derde vol, in de foyer speelt geen muziek, en je mag tussendoor even naar buiten.</p></div>
 
 <p>Neem toegankelijkheid meteen mee in de technische check die je toch al doet. En nodig vooral af en toe een ervaringsdeskundige uit bij de doorloop, de generale of de opbouw. Wat je dan nog kunt aanpassen, los je meteen op. Ontbreekt er iets groters, zoals een ringleiding of een scherm voor boventitels? Zet het op de lijst voor de volgende productie, zodat het een plek krijgt in de planning en de begroting.</p>
 
@@ -101,7 +107,7 @@ export const module4 = {
 
 <div class="kader kader-richtlijnen"><div class="kader-label">Richtlijnen voor routes en doorgangen</div><p>Voor de route zelf is de Routekaart toegankelijke festivals van de Coalitie voor Inclusie een handige checklist. Die is geschreven voor festivals, maar werkt ook voor een gebouw: doorgangen van minstens 90 centimeter, drempels van hooguit 2 centimeter, bewegwijzering met contrast en pictogrammen, extra licht bij de uitgangen, zitplekken onderweg en een prikkelarme ruimte. De gids <em>Naar toegankelijke Haagse evenementen</em> van Voorall raadt aan om alle routes na te gaan met een stok van 90 centimeter. Zo merk je meteen waar de doorgang te smal is.</p></div>
 
-<div class="kader kader-voorbeeld"><div class="kader-label">Voorbeeld</div><p>De weg vinden gaat niet voor iedereen via een bordje. In het Verzetsmuseum in Amsterdam liggen geleidelijnen in de vloer. Blinde en slechtziende bezoekers kunnen die volgen met hun stok of voeten. Voeltegels helpen om belangrijke plekken te vinden.</p></div>
+<div class="kader kader-voorbeeld"><div class="kader-label">Voorbeeld</div><figure class="kader-foto"><img src="${verzetsmuseumPlattegrond}" style="aspect-ratio: 2 / 1; object-fit: cover; object-position: 62% 50%;" alt="Een bezoeker leest met de vingers de reliëflijnen en de braille op een voelplattegrond van het Verzetsmuseum. Op de donkere plattegrond staan de zalen in grote witte letters en in braille, zoals De Nederlandse koloniën en Tijdelijke tentoonstelling." /><figcaption>Een voelplattegrond in het Verzetsmuseum. Foto: Verzetsmuseum</figcaption></figure><p>De weg vinden gaat niet voor iedereen via een bordje. In het Verzetsmuseum in Amsterdam liggen geleidelijnen in de vloer. Blinde en slechtziende bezoekers kunnen die volgen met hun stok of voeten. Voeltegels helpen om belangrijke plekken te vinden.</p></div>
 
 <div class="kader kader-tip"><div class="kader-label">Tip</div><p>Sommige bezoekers nemen medicijnen, speciale voeding of extra water mee. Bij de tassencontrole moeten ze dan soms uitleggen waarom, met een rij mensen achter zich. Een beveiliger met een <em lang="en">open mind</em> maakt dat een stuk makkelijker. Maak daarom met iedereen die tassen controleert duidelijke afspraken over medicijnen, hulpmiddelen zoals een stok of klapkrukje, en assistentiehonden. Zet op je website wat wel en niet mag. Heeft iemand iets nodig wat normaal niet mag? Vertel dan hoe die dat kan melden, vooraf of bij de ingang, bijvoorbeeld met een medicijnpaspoort.</p></div>
 
@@ -117,6 +123,11 @@ export const module4 = {
 
     voorbeeld: {
       titel: 'Een voorbeeld dat de norm verlegt: Battersea Arts Centre',
+      fotos: [
+        { src: batterseaRustruimte, alt: 'De vaste rustruimte van Battersea Arts Centre: een kamer met een oude schouw, donkerblauwe en turquoise kussens en matrassen op de vloer, een bankje met dekens en koptelefoons tegen geluid.' },
+        { src: batterseaHellingbaan, alt: 'De ingang van Battersea Arts Centre aan Lavender Hill: naast de stenen trap loopt een brede, flauwe hellingbaan met een verlichte leuning langs de gevel.' },
+      ],
+      fotosBijschrift: 'De vaste rustruimte en de hellingbaan bij de ingang aan Lavender Hill. © Battersea Arts Centre',
       quote: 'Af en toe een uptight performance, voor wie liever in stilte zit.',
       alineas: [
         'Jess Thom is kunstenaar en heeft het syndroom van Gilles de la Tourette. Ze heeft tics: plotselinge geluiden en bewegingen, en woorden die ze vaak zegt of roept, zoals "biscuit". In 2011 vroeg de manager van een Londens theater haar in de pauze om de rest van de voorstelling vanuit de geluidscabine te volgen, omdat andere bezoekers hadden geklaagd. Ze besloot nooit meer naar het theater te gaan.',

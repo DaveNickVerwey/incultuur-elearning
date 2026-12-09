@@ -443,6 +443,20 @@ function Module() {
                           </figcaption>
                         </figure>
                       )}
+                      {module.intro.voorbeeld.fotos && (
+                        <figure style={{ margin: 0 }}>
+                          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '2px' }}>
+                            {module.intro.voorbeeld.fotos.map((f, i) => (
+                              <img key={i} src={f.src} alt={f.alt} style={{ width: '100%', height: isMobiel ? '130px' : '220px', objectFit: 'cover', display: 'block' }} />
+                            ))}
+                          </div>
+                          {module.intro.voorbeeld.fotosBijschrift && (
+                            <figcaption style={{ padding: '0.6rem 1rem', background: 'rgba(0,0,0,0.35)', fontSize: '0.75rem', color: 'rgba(255,255,255,0.8)', lineHeight: '1.5', fontStyle: 'italic' }}>
+                              {metEngels(module.intro.voorbeeld.fotosBijschrift)}
+                            </figcaption>
+                          )}
+                        </figure>
+                      )}
                       {module.intro.voorbeeld.foto && (
                         <figure style={{ margin: 0 }}>
                           <img
