@@ -121,7 +121,7 @@ function Sidebar({ actief, voortgang = {}, profiel: profielProp }) {
 
       {/* Logo */}
       <div style={{ padding: '1.25rem', borderBottom: '1px solid rgba(0,0,0,0.09)', display: 'flex', justifyContent: 'center' }}>
-        <img src={logo} alt="InCultuur" style={{ height: '50px', width: 'auto', objectFit: 'contain' }} />
+        <img src={logo} alt="InCultuur Community" style={{ height: '50px', width: 'auto', objectFit: 'contain' }} />
       </div>
 
       <nav aria-label="Hoofdmenu" style={{ flex: 1, padding: '0.75rem' }}>

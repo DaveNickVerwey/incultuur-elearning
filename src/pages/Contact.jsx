@@ -67,7 +67,7 @@ function Contact() {
             De InCultuur Boost wordt aangeboden door:
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', alignItems: 'center' }}>
-            <img src={logoCommunity} alt="InCultuur" style={{ height: '40px', width: 'auto', objectFit: 'contain' }} />
+            <img src={logoCommunity} alt="InCultuur Community" style={{ height: '40px', width: 'auto', objectFit: 'contain' }} />
             <img src={logoDenHaag} alt="Gemeente Den Haag" style={{ height: '70px', width: 'auto', objectFit: 'contain' }} />
           </div>
         </div>
